@@ -1,46 +1,324 @@
 {
   "title": "GardenAutoChess · 网格多格建筑 & 自走棋 3D 特效动图库",
-  "subtitle": "方形网格俄罗斯方块多格建筑（PG01–08）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
+  "subtitle": "方形网格多格建筑（PG01–16 + 藤蔓缠绕）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
   "stats": {
-    "polyomino_count": 7,
+    "polyomino_count": 16,
     "building_count": 8,
     "dummy_count": 11,
     "vfx_count": 17,
-    "clip_count": 76,
+    "clip_count": 94,
     "fps": 20,
     "resolution": "640×400"
   },
   "highlights": [
     {
-      "id": "PG08",
-      "title": "多格自适应冰封 & 护盾",
-      "tag": "俄罗斯方块多格",
-      "anim": "assets/media/pg08_adapt_mc.webp",
-      "poster": "assets/posters/pg08_adapt_mc.webp"
+      "id": "PG12",
+      "title": "Cat-5 狂暴风暴银灰飓风 V4",
+      "tag": "Batch 4 精选",
+      "anim": "assets/media/pg12_haste_mc.webp",
+      "poster": "assets/posters/pg12_haste_mc.webp"
     },
     {
-      "id": "PG05",
-      "title": "2×2 金库 3D 浮雕金币喷泉",
-      "tag": "经济产出",
-      "anim": "assets/media/pg05_coins_lo.webp",
-      "poster": "assets/posters/pg05_coins_lo.webp"
+      "id": "PG13",
+      "title": "锻钢盾刺反甲 · 格挡直线弹反",
+      "tag": "Batch 4 精选",
+      "anim": "assets/media/pg13_thorns_mc.webp",
+      "poster": "assets/posters/pg13_thorns_mc.webp"
     },
     {
-      "id": "BC04",
-      "title": "真实冰川冰封 V2 · 双面折射",
-      "tag": "冰川材质",
-      "anim": "assets/media/bc04_frost_lo.webp",
-      "poster": "assets/posters/bc04_frost_lo.webp"
+      "id": "PG16",
+      "title": "过载自爆 · 16 舌不规则狂暴爆炎",
+      "tag": "Batch 4 精选",
+      "anim": "assets/media/pg16_blast_lo.webp",
+      "poster": "assets/posters/pg16_blast_lo.webp"
     },
     {
-      "id": "PG07",
-      "title": "迫击炮高抛烈焰轰击 T 型要塞",
-      "tag": "多格重火雨",
-      "anim": "assets/media/pg07_mortar_mc.webp",
-      "poster": "assets/posters/pg07_mortar_mc.webp"
+      "id": "PG15",
+      "title": "龙窑纵贯烈焰喷射走廊",
+      "tag": "Batch 4 精选",
+      "anim": "assets/media/pg15_flame_mc.webp",
+      "poster": "assets/posters/pg15_flame_mc.webp"
     }
   ],
   "items": [
+    {
+      "id": "PG09",
+      "section": "polyomino",
+      "name": "多格建筑范围回血泉水（Emerald Healing Spring）",
+      "asset_id": "Vfx_PG09_HealingSpring",
+      "badge": "已审定 · 基线",
+      "category": "增益与进化",
+      "size": "翡翠泉涌 + 双股翠流 → 多栋建筑升起 3D 玉雕 +",
+      "summary": "L 型生命神殿蓄满触发后，屋顶涌出晶莹翡翠水珠与草坪疗愈光浪，向两侧相邻的 1×2 高塔与 2×2 要塞甩出双股翡翠丝带，受疗建筑欢快弹性轻跃并在屋顶升起已审定 3D 折面玉雕 `+`！",
+      "metrics": [
+        {
+          "k": "视觉可读性",
+          "v": "清晰传达「谁是治疗源 → 跨格奶了哪几栋多格建筑」"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 泉涌与玉雕 +",
+          "caption": "PG09 低角度检视翡翠泉水喷珠、翠流传导与屋顶 3D +",
+          "anim": "assets/media/pg09_heal_lo.webp",
+          "poster": "assets/posters/pg09_heal_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 多栋联疗",
+          "caption": "PG09 实战视角同时治疗 3 栋多格建筑",
+          "anim": "assets/media/pg09_heal_mc.webp",
+          "poster": "assets/posters/pg09_heal_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG10",
+      "section": "polyomino",
+      "name": "建筑星级进化 / 升级蜕变（Building Tier Upgrade）",
+      "asset_id": "Vfx_PG10_BuildingTierUp",
+      "badge": "已审定 · 基线",
+      "category": "增益与进化",
+      "size": "L 型鎏金光幕 + 物理体量壮大 + 3D 雕金 3★ 徽章",
+      "summary": "专为多格建筑升级/合体进化打造：精确贴合 L 型外轮廓的鎏金光幕与桂冠波环节节攀升，高潮瞬间建筑弹性跃起并实质长高变厚（1.18×），顶部浮现一枚旋转的 3D 锻金 3★ 徽章！",
+      "metrics": [
+        {
+          "k": "实体反馈",
+          "v": "轮廓升光 + 物理体量升级 + 悬浮雕金徽章三段式爽感"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 蜕变长高 + 3★",
+          "caption": "PG10 近距检视 L 型建筑实体成长与 3D 雕金 3★ 徽章",
+          "anim": "assets/media/pg10_tierup_lo.webp",
+          "poster": "assets/posters/pg10_tierup_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 格网升级",
+          "caption": "PG10 方形网格升级全局观感",
+          "anim": "assets/media/pg10_tierup_mc.webp",
+          "poster": "assets/posters/pg10_tierup_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG11",
+      "section": "polyomino",
+      "name": "地震裂地冲击波（Seismic Earth-Shatter Line）",
+      "asset_id": "Vfx_PG11_SeismicLane",
+      "badge": "已审定 · 基线",
+      "category": "重型元素与机关",
+      "size": "4 格逐格裂地 + Style 8 雕石玄武岩突刺 + 尘浪",
+      "summary": "全新 Mode 17 炽裂地缝 + Style 8 哑光雕石玄武岩材质！2×2 重型震地堡垒蓄力砸盘，沿前方 4 格以 0.085s 错拍依次撕裂地面、冲出厚重棱面玄武岩尖刺与滚滚烟尘，将敌方 T 型要塞震飞并触发白→暖红→白重击！",
+      "metrics": [
+        {
+          "k": "材质区分",
+          "v": "哑光粗颗粒玄武岩 + 炽热岩浆裂隙，与冰川蓝冰彻底区分"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 逐格破土重击",
+          "caption": "PG11 2×2 震地堡垒砸出 4 格玄武岩突刺重击敌方 T 型要塞",
+          "anim": "assets/media/pg11_quake_mc.webp",
+          "poster": "assets/posters/pg11_quake_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 地震纵贯路线",
+          "caption": "PG11 棋盘总览视角地震推进路线",
+          "anim": "assets/media/pg11_quake_ov.webp",
+          "poster": "assets/posters/pg11_quake_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG12",
+      "section": "polyomino",
+      "name": "狂暴风暴飓风 / Cat-5 裂风银灰龙卷 V4（Cat-5 Destructive Hurricane V4）",
+      "asset_id": "Vfx_PG12_StormHurricane_V4",
+      "badge": "已审定 · 基线",
+      "category": "增益与进化",
+      "size": "3 层暗灰超级漏斗 + 5 裂风刃 + 风暴闪电 + 卷飞残砖暗云",
+      "summary": "针对「破坏力不强」彻底强化物理毁灭感！保留风暴银灰色调与经典漏斗飓风轮廓，升级为 3 层高速对转暗风暴超级漏斗（±10.5 rad/s），叠加 5 道 Mode 0 环切裂风刃、4 道漏斗内炸裂的锯齿风暴静电闪电、2 道地面翻涌暗灰风暴尘裙与地形冲刷压痕，以及 38+ 枚被狂风连根拔起高速螺旋升空与四处飞溅的 3D 碎石残砖与暗云；实战演示改为我方风塔召唤飓风直吞敌方 2×2 要塞与侧翼 1×2 塔，触发持续剧烈抖动与 3 连重创白→暖红→白击退！",
+      "metrics": [
+        {
+          "k": "破坏力拉满",
+          "v": "5 道环切风刃 + 4 道风暴闪电 + 38+ 螺旋残砖暗云 + 敌阵 3 连重创"
+        },
+        {
+          "k": "色彩与形态",
+          "v": "深风暴岩灰 + 银灰风刃 + 纯暗风暴云（零绿调、零溢出河岸）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 GIF · 闪电风刃卷残砖",
+          "caption": "PG12 V4 近距检视 3 层暗灰超级飓风、风暴闪电、环切裂风刃与螺旋飞石",
+          "anim": "assets/media/pg12_haste_lo.webp",
+          "poster": "assets/posters/pg12_haste_lo.webp"
+        },
+        {
+          "label": "微距实战 GIF · 吞噬敌阵要塞",
+          "caption": "PG12 V4 实战视角：我方绿格风塔召唤飓风摧毁敌方红格 2×2 要塞与 1×2 塔",
+          "anim": "assets/media/pg12_haste_mc.webp",
+          "poster": "assets/posters/pg12_haste_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG13",
+      "section": "polyomino",
+      "name": "反伤刃甲 / 锻钢盾刺格挡弹反 V3（Forged Thornmail Reflect V3）",
+      "asset_id": "Vfx_PG13_ThornmailReflect_V3",
+      "badge": "已审定 · 基线",
+      "category": "重型元素与机关",
+      "size": "立体锻钢鎏金鸢盾 + 逐格实墙 18 刃甲刺 + 直线弹反光束",
+      "summary": "彻底重构为一眼辨识的防御反伤「反甲 / 刃甲」视觉语言（原 R2 缠绕荆棘已完整保留为 EmitVineEntangle）：敌弹命中我方 1×2 建筑时，我方不闪红而是触发金色稳固格挡，四面实墙与檐角瞬间弹出 18 枚锻钢鎏金刃甲尖刺（Style 0 金属扫光），正面凌空张开双色锻造鸢盾并炸出格挡月弧与火星，随即沿直线向敌塔暴射金色弹反光束与 3 枚金属反刺，将偷袭者狠狠反震闪红！",
+      "metrics": [
+        {
+          "k": "正统反甲三段",
+          "v": "受击立盾爆金属刃刺 → CLANG 格挡火星 → 直线弹反重击敌塔"
+        },
+        {
+          "k": "旧版保留",
+          "v": "R2 缠绕荆棘已保留为 EmitVineEntangle（顶部总览可见归档动图）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 GIF · 立盾爆刺",
+          "caption": "PG13 V3 近距检视逐格贴墙金属刃刺、立体锻造鸢盾与格挡月弧",
+          "anim": "assets/media/pg13_thorns_lo.webp",
+          "poster": "assets/posters/pg13_thorns_lo.webp"
+        },
+        {
+          "label": "微距实战 GIF · 格挡直线弹反",
+          "caption": "PG13 V3 实战完整链路：敌射 → 我方反甲立盾弹开 → 直线反伤敌塔闪红",
+          "anim": "assets/media/pg13_thorns_mc.webp",
+          "poster": "assets/posters/pg13_thorns_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG14",
+      "section": "polyomino",
+      "name": "远程护盾充能传导链路（Shield Capacitor Conduit）",
+      "asset_id": "Vfx_PG14_ShieldConduit",
+      "badge": "已审定 · 基线",
+      "category": "增益与进化",
+      "size": "双股冰蓝编织能流 + 水晶球 → 前排充起 L 型晶盾",
+      "summary": "区别于贴边焊缝（PG03）的跨格远程辅助语言！后排 1×2 充能电池向隔开 2 格的前排 L 型堡垒射出双股螺旋编织的冰蓝能流与翻滚水晶球，抵达瞬间前排堡垒精确充起严丝合缝的 L 型多格能量护盾！",
+      "metrics": [
+        {
+          "k": "形态贴合",
+          "v": "自动按前排 L 型建筑占格生成对应 L 型能量屏障"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 隔空充起 L 型盾",
+          "caption": "PG14 后排电池跨格传导水晶能流，为前排充起 L 型护盾",
+          "anim": "assets/media/pg14_conduit_mc.webp",
+          "poster": "assets/posters/pg14_conduit_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 跨排联动视野",
+          "caption": "PG14 棋盘总览视角后排充能前排",
+          "anim": "assets/media/pg14_conduit_ov.webp",
+          "poster": "assets/posters/pg14_conduit_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG15",
+      "section": "polyomino",
+      "name": "龙窑纵贯烈焰喷射走廊（Dragon-Kiln Flame Jet）",
+      "asset_id": "Vfx_PG15_FlameCorridor",
+      "badge": "已审定 · 基线",
+      "category": "重型元素与机关",
+      "size": "1.08s 水平喷射 Mode 8 龙息火锥 + 敌堡燃焰",
+      "summary": "复用已审定 AC06 Mode 8 体积火焰，重构成水平纵贯 3 格的龙息喷火器！1×2 龙窑炮口持续喷射 1.08s 汹涌翻滚的红橙金芯火焰喷流，沿路烤焦 3 格草坪并在敌方 L 型要塞表面卷起舔舐火舌与 3 连灼烧红闪！",
+      "metrics": [
+        {
+          "k": "视觉张力",
+          "v": "水平火锥喷流 + 火星激射 + 目标舔舐火舌三层体积叠加"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 龙息水平喷火",
+          "caption": "PG15 1×2 龙窑喷出 3 格水平龙息火焰持续灼烧 L 型要塞",
+          "anim": "assets/media/pg15_flame_mc.webp",
+          "poster": "assets/posters/pg15_flame_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 纵贯火道覆盖",
+          "caption": "PG15 棋盘总览视角火焰走廊",
+          "anim": "assets/media/pg15_flame_ov.webp",
+          "poster": "assets/posters/pg15_flame_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG16",
+      "section": "polyomino",
+      "name": "能量过载自爆 · 不规则狂暴爆炎 V2（Irregular Meltdown Blast V2）",
+      "asset_id": "Vfx_PG16_OverchargeBlast_V2",
+      "badge": "已审定 · 基线",
+      "category": "重型元素与机关",
+      "size": "16 舌非对称狂暴火舌 + 18 团翻涌炽底烟云 + 28 飞石",
+      "summary": "彻底移除 R1 的规则半圆火罩与圆形气环：改为 4 处偏心错落小火芯 + 16 条高低长短剧烈随机的 3D 弯曲火舌向四面狂暴喷射，叠加 18 团大小不一的奶油烟云与炽红底照焦烟（Style 5）不规则外涌，配合 28 块飞石横扫 3×3 敌阵，爆炸轮廓极其狂野有机！",
+      "metrics": [
+        {
+          "k": "轮廓打破",
+          "v": "零几何半球/圆环，全非对称多瓣火舌 + 焦烟喷涌"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 预警到巨爆",
+          "caption": "PG16 近距检视 0.44s 过载预警收缩与震撼气浪大爆破",
+          "anim": "assets/media/pg16_blast_lo.webp",
+          "poster": "assets/posters/pg16_blast_lo.webp"
+        },
+        {
+          "label": "总览 GIF · 3×3 范围掀翻",
+          "caption": "PG16 总览视角波及 3 座敌方多格建筑",
+          "anim": "assets/media/pg16_blast_ov.webp",
+          "poster": "assets/posters/pg16_blast_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG13B",
+      "section": "polyomino",
+      "name": "被藤蔓缠绕 / 带刺荆棘束缚（Briar Vine Entangle）",
+      "asset_id": "Vfx_PG13B_VineEntangle",
+      "badge": "已审定 · 保留资产",
+      "category": "重型元素与机关",
+      "size": "6 条贴墙/跨顶 3D 缠绕藤蔓 + 36 枚藤生红绿尖刺",
+      "summary": "由 Batch 4 R2 评审保留的「被藤蔓缠绕」控场/持续伤害独立特效（接口 EmitVineEntangle）：6 条五棱木质 3D 藤蔓紧贴多格建筑四壁螺旋攀附并交错覆盖屋顶，36 枚蔷薇尖刺直接从藤身生出，极具束缚缠绕感。",
+      "metrics": [
+        {
+          "k": "保留定位",
+          "v": "独立控场/缠绕 DoT 资产（与 PG13 锻钢反甲并存）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 四壁缠藤生刺",
+          "caption": "PG13B 近距检视贴墙盘绕与跨顶 3D 荆棘藤蔓",
+          "anim": "assets/media/pg13_vine_snare_preserved_lo.webp",
+          "poster": "assets/posters/pg13_vine_snare_preserved_lo.webp"
+        },
+        {
+          "label": "微距实战 · 建筑缠绕控场",
+          "caption": "PG13B 实战视角展示建筑被带刺藤蔓紧缚缠绕",
+          "anim": "assets/media/pg13_vine_snare_preserved_mc.webp",
+          "poster": "assets/posters/pg13_vine_snare_preserved_mc.webp"
+        }
+      ]
+    },
     {
       "id": "PG01",
       "section": "polyomino",
@@ -340,7 +618,7 @@
       "section": "building",
       "name": "冰霜结晶减速 / 冰冻 · 真实冰川重做 V2（Glacial Ice Freeze V2）",
       "asset_id": "Vfx_BC04_FrostFreeze_V2",
-      "badge": "R2 重做 · 真实冰川质感",
+      "badge": "已审定 · 基线",
       "category": "元素建筑攻击",
       "size": "3D 冰枪 → 8 块实心冰礁 + 6 面半透冰块 + 冻霜地面",
       "summary": "针对 R1「不像冰、质感不对」彻底重做：抛弃原 Mode 6 护盾线框玻璃，新建 3 套专属冰川管线——① Style 6（ZWrite On 实心冰川着色器：双深度视差内部裂纹 + 深蓝冰芯→冰青透射→湿润高光）打造 8 块斜切底冰礁与旋转冰枪/碎冰屑；② Mode 12（正背面分离双面折射冰块：背面深海冰蓝阻隔草地透绿，正面厚润冰青与冰霜切棱且清晰透出冰封在内的淡蓝敌塔）；③ Mode 13 贴地有机冻霜龟裂地壳，全程零泥球烟团、零线框网格！",
@@ -500,7 +778,7 @@
       "section": "dummies",
       "name": "近战普攻打击感（AC03 × 双白胶囊）",
       "asset_id": "Dummy_AC03_MeleeSlash",
-      "badge": "R3 精修 · 白→暖红→白",
+      "badge": "已审定 · 基线",
       "category": "近战与暴击",
       "size": "胶囊攻方 → 胶囊靶子",
       "summary": "攻方白色胶囊前冲微倾挥斩；刀光接触瞬间靶子胶囊闪白、0.028s 轻顿帧、沿斩击方向后退 0.26m 并后仰 22° 后弹性回正。 【R3 曲线精修】采用非对称「瞬时白闪（0–12%）→ EaseOut 快起克制暖红（12–36%）→ EaseOut 缓收渐回纯白（36–100%）」三段过渡，乘法着色完整保留白模 3D 立体阴影，告别过红番茄感。",
@@ -528,7 +806,7 @@
       "section": "dummies",
       "name": "暴击重斩打击感（AC04 × 胶囊劈重型长方体）",
       "asset_id": "Dummy_AC04_CritSlash",
-      "badge": "R3 精修 · 白→暖红→白",
+      "badge": "已审定 · 基线",
       "category": "近战与暴击",
       "size": "胶囊攻方 → 重型白长方体",
       "summary": "攻方大幅蓄力跃斩；双层金刃命中重型白长方体瞬间触发 0.058s 强烈顿帧 + 高频受击微震 + 暖金闪白 + 0.52m 强击退、38° 大幅后仰与落地二次挤压！ 【R3 曲线精修】采用非对称「瞬时白闪（0–12%）→ EaseOut 快起克制暖红（12–36%）→ EaseOut 缓收渐回纯白（36–100%）」三段过渡，乘法着色完整保留白模 3D 立体阴影，告别过红番茄感。",
@@ -556,7 +834,7 @@
       "section": "dummies",
       "name": "远程飞梭受击（AC05 × 胶囊射白立方体）",
       "asset_id": "Dummy_AC05_RangedDart",
-      "badge": "R3 精修 · 白→暖红→白",
+      "badge": "已审定 · 基线",
       "category": "远程与爆破",
       "size": "胶囊射手 → 远处白方块",
       "summary": "射手胶囊发射瞬间轻微后坐，风梭沿抛物线抵达 0.48s 瞬间精准命中远端白色立方体，触发薄荷白闪光、瞬时后仰与轻弹起。 【R3 曲线精修】采用非对称「瞬时白闪（0–12%）→ EaseOut 快起克制暖红（12–36%）→ EaseOut 缓收渐回纯白（36–100%）」三段过渡，乘法着色完整保留白模 3D 立体阴影，告别过红番茄感。",
@@ -584,7 +862,7 @@
       "section": "dummies",
       "name": "烈焰法球群炸（AC06 × 3 目标集群爆飞）",
       "asset_id": "Dummy_AC06_FireballCluster",
-      "badge": "R3 精修 · 白→暖红→白",
+      "badge": "已审定 · 基线",
       "category": "远程与爆破",
       "size": "法球命中 长方体+方块+胶囊 3 靶",
       "summary": "施法胶囊后仰甩出 3D 体积烈焰火球；0.52s 落地爆发 8 道跃动火舌同时将 3 个不同体型白模靶子沿径向齐齐炸飞弹跳、齐闪橙红受击光！ 【R3 曲线精修】采用非对称「瞬时白闪（0–12%）→ EaseOut 快起克制暖红（12–36%）→ EaseOut 缓收渐回纯白（36–100%）」三段过渡，乘法着色完整保留白模 3D 立体阴影，告别过红番茄感。",
@@ -612,7 +890,7 @@
       "section": "dummies",
       "name": "高空下砸重压（AC07 × 靶子直接砸扁！）",
       "asset_id": "Dummy_AC07_SkySlamCrush",
-      "badge": "R4 统一 · 白→暖红→白",
+      "badge": "已审定 · 基线",
       "category": "预警与重击",
       "size": "红圈内重型长方体 + 小方块",
       "summary": "红圈充能期间圈内靶子紧张微抖；0.75s 高空熔岩锤精准砸落瞬间将白色长方体与小方块垂直压扁至 0.38 倍高（宽 1.52 倍），随震荡弹起复原，下砸重量感拉满！ 【R4 统一】砸扁瞬间同步应用三段式「白→暖珊瑚红→白」非对称受击过渡曲线。",
@@ -640,7 +918,7 @@
       "section": "dummies",
       "name": "扇形顺劈横扫（AC08 × 扇弧 3 靶错拍扫飞）",
       "asset_id": "Dummy_AC08_ConeSweep",
-      "badge": "R4 统一 · 白→暖红→白",
+      "badge": "已审定 · 基线",
       "category": "预警与重击",
       "size": "重型长方体横扫 3 目标",
       "summary": "施法长方体蓄力后向前猛冲，双层宽幅弯月重斩横扫 75° 扇区内 3 枚白体靶子，按 0.04s 刀光扫过先后顺序依次横甩击飞！ 【R4 统一】扇区 3 靶随刀光错拍依次打出「白→暖珊瑚红→白」受击波浪。",
@@ -668,7 +946,7 @@
       "section": "dummies",
       "name": "直线贯穿多米诺（AC09 × 纵队 3 靶依次挑飞）",
       "asset_id": "Dummy_AC09_LineDomino",
-      "badge": "R4 统一 · 白→暖红→白",
+      "badge": "已审定 · 基线",
       "category": "预警与重击",
       "size": "小方块 → 胶囊 → 重长方体 纵队",
       "summary": "3D 破地光矛沿直线走廊高速穿行，沿途排列的小方块、中胶囊与重型长方体随矛尖掠过逐一左右挑飞翻仰，呈现爽快的穿刺多米诺手感！ 【R4 统一】纵队 3 靶随光矛穿刺逐个呈现「白→暖红→白」连锁过渡。",
@@ -776,7 +1054,7 @@
       "section": "dummies",
       "name": "玩偶淘汰退场 · 3D 发光金边消融 + 棉云（Dummy_AC16_UnitKO_Dissolve）",
       "asset_id": "Dummy_AC16_UnitKO_Dissolve",
-      "badge": "R3 精修 · 白红过渡+3D消融",
+      "badge": "已审定 · 基线",
       "category": "升星与辅助",
       "size": "红闪受击 → 0.56s 双面 3D 金边消融 → 棉云退场",
       "summary": "为白模着色器新增双面中空 3D 程序化云团噪声消融管线（ShadowCaster 投影同步裁剪消失）：0.00–0.08s 吃致命一击红闪受挫 → 0.08–0.64s 白色胶囊微微上浮，表面泛起明亮暖金发光轮廓孔洞自上而下有机侵蚀消融，并在消融中后段由蓬松棉云与袅袅轻烟顺势包裹带走，彻底告别硬切消失！",
