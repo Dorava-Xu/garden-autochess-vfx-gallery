@@ -1,0 +1,851 @@
+{
+  "title": "GardenAutoChess · 自走棋 3D 特效动图库",
+  "subtitle": "绘本风 3D 体积手绘材质 · 单 DrawCall 矢量 SDF + 雕塑几何 · 白模靶子打击感实机全收录",
+  "stats": {
+    "vfx_count": 17,
+    "dummy_count": 11,
+    "clip_count": 46,
+    "fps": 20,
+    "resolution": "640×400"
+  },
+  "highlights": [
+    {
+      "id": "DM02",
+      "title": "暴击重斩 · 白→暖红→白顿帧",
+      "tag": "近战打击感",
+      "anim": "assets/media/dm02_crit_lo.webp",
+      "poster": "assets/posters/dm02_crit_lo.webp"
+    },
+    {
+      "id": "DM05",
+      "title": "高空下砸 · 靶子直接砸扁！",
+      "tag": "重压挤压",
+      "anim": "assets/media/dm05_skyslam_mc.webp",
+      "poster": "assets/posters/dm05_skyslam_mc.webp"
+    },
+    {
+      "id": "AC06",
+      "title": "烈焰炎阳法球 · 8 舌 3D 体积火",
+      "tag": "3D 体积火焰",
+      "anim": "assets/media/ac06_r2_mc.webp",
+      "poster": "assets/posters/ac06_r2_mc.webp"
+    },
+    {
+      "id": "DM11",
+      "title": "玩偶淘汰 KO · 3D 发光金边消融",
+      "tag": "中空消融",
+      "anim": "assets/media/dm13_ko_lo.webp",
+      "poster": "assets/posters/dm13_ko_lo.webp"
+    }
+  ],
+  "items": [
+    {
+      "id": "DM01",
+      "section": "dummies",
+      "name": "近战普攻打击感（AC03 × 双白胶囊）",
+      "asset_id": "Dummy_AC03_MeleeSlash",
+      "badge": "R3 精修 · 白→暖红→白",
+      "category": "近战与暴击",
+      "size": "胶囊攻方 → 胶囊靶子",
+      "summary": "攻方白色胶囊前冲微倾挥斩；刀光接触瞬间靶子胶囊闪白、0.028s 轻顿帧、沿斩击方向后退 0.26m 并后仰 22° 后弹性回正。 【R3 曲线精修】采用非对称「瞬时白闪（0–12%）→ EaseOut 快起克制暖红（12–36%）→ EaseOut 缓收渐回纯白（36–100%）」三段过渡，乘法着色完整保留白模 3D 立体阴影，告别过红番茄感。",
+      "metrics": [
+        {
+          "k": "对应意见",
+          "v": "去掉过红！改「白→暖红→白」非对称快起缓收节奏曲线"
+        },
+        {
+          "k": "曲线参数",
+          "v": "瞬白 0–12% · 快起暖红 12–36%（peak 0.78–0.86）· 缓退纯白 36–100%"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度实机动图 · 近战普攻",
+          "caption": "DM01 近战普攻受击反馈",
+          "anim": "assets/media/dm01_melee_lo.webp",
+          "poster": "assets/posters/dm01_melee_lo.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM02",
+      "section": "dummies",
+      "name": "暴击重斩打击感（AC04 × 胶囊劈重型长方体）",
+      "asset_id": "Dummy_AC04_CritSlash",
+      "badge": "R3 精修 · 白→暖红→白",
+      "category": "近战与暴击",
+      "size": "胶囊攻方 → 重型白长方体",
+      "summary": "攻方大幅蓄力跃斩；双层金刃命中重型白长方体瞬间触发 0.058s 强烈顿帧 + 高频受击微震 + 暖金闪白 + 0.52m 强击退、38° 大幅后仰与落地二次挤压！ 【R3 曲线精修】采用非对称「瞬时白闪（0–12%）→ EaseOut 快起克制暖红（12–36%）→ EaseOut 缓收渐回纯白（36–100%）」三段过渡，乘法着色完整保留白模 3D 立体阴影，告别过红番茄感。",
+      "metrics": [
+        {
+          "k": "对应意见",
+          "v": "去掉过红！改「白→暖红→白」非对称快起缓收节奏曲线"
+        },
+        {
+          "k": "曲线参数",
+          "v": "瞬白 0–12% · 快起暖红 12–36%（peak 0.78–0.86）· 缓退纯白 36–100%"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度实机动图 · 暴击重斩",
+          "caption": "DM02 暴击重斩受击反馈",
+          "anim": "assets/media/dm02_crit_lo.webp",
+          "poster": "assets/posters/dm02_crit_lo.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM03",
+      "section": "dummies",
+      "name": "远程飞梭受击（AC05 × 胶囊射白立方体）",
+      "asset_id": "Dummy_AC05_RangedDart",
+      "badge": "R3 精修 · 白→暖红→白",
+      "category": "远程与爆破",
+      "size": "胶囊射手 → 远处白方块",
+      "summary": "射手胶囊发射瞬间轻微后坐，风梭沿抛物线抵达 0.48s 瞬间精准命中远端白色立方体，触发薄荷白闪光、瞬时后仰与轻弹起。 【R3 曲线精修】采用非对称「瞬时白闪（0–12%）→ EaseOut 快起克制暖红（12–36%）→ EaseOut 缓收渐回纯白（36–100%）」三段过渡，乘法着色完整保留白模 3D 立体阴影，告别过红番茄感。",
+      "metrics": [
+        {
+          "k": "对应意见",
+          "v": "去掉过红！改「白→暖红→白」非对称快起缓收节奏曲线"
+        },
+        {
+          "k": "曲线参数",
+          "v": "瞬白 0–12% · 快起暖红 12–36%（peak 0.78–0.86）· 缓退纯白 36–100%"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距实机动图 · 远程命中",
+          "caption": "DM03 远程飞梭命中反馈",
+          "anim": "assets/media/dm03_dart_mc.webp",
+          "poster": "assets/posters/dm03_dart_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM04",
+      "section": "dummies",
+      "name": "烈焰法球群炸（AC06 × 3 目标集群爆飞）",
+      "asset_id": "Dummy_AC06_FireballCluster",
+      "badge": "R3 精修 · 白→暖红→白",
+      "category": "远程与爆破",
+      "size": "法球命中 长方体+方块+胶囊 3 靶",
+      "summary": "施法胶囊后仰甩出 3D 体积烈焰火球；0.52s 落地爆发 8 道跃动火舌同时将 3 个不同体型白模靶子沿径向齐齐炸飞弹跳、齐闪橙红受击光！ 【R3 曲线精修】采用非对称「瞬时白闪（0–12%）→ EaseOut 快起克制暖红（12–36%）→ EaseOut 缓收渐回纯白（36–100%）」三段过渡，乘法着色完整保留白模 3D 立体阴影，告别过红番茄感。",
+      "metrics": [
+        {
+          "k": "对应意见",
+          "v": "去掉过红！改「白→暖红→白」非对称快起缓收节奏曲线"
+        },
+        {
+          "k": "曲线参数",
+          "v": "瞬白 0–12% · 快起暖红 12–36%（peak 0.78–0.86）· 缓退纯白 36–100%"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距实机动图 · 火球群炸",
+          "caption": "DM04 烈焰法球群炸 3 白模靶子",
+          "anim": "assets/media/dm04_fireball_mc.webp",
+          "poster": "assets/posters/dm04_fireball_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM05",
+      "section": "dummies",
+      "name": "高空下砸重压（AC07 × 靶子直接砸扁！）",
+      "asset_id": "Dummy_AC07_SkySlamCrush",
+      "badge": "R4 统一 · 白→暖红→白",
+      "category": "预警与重击",
+      "size": "红圈内重型长方体 + 小方块",
+      "summary": "红圈充能期间圈内靶子紧张微抖；0.75s 高空熔岩锤精准砸落瞬间将白色长方体与小方块垂直压扁至 0.38 倍高（宽 1.52 倍），随震荡弹起复原，下砸重量感拉满！ 【R4 统一】砸扁瞬间同步应用三段式「白→暖珊瑚红→白」非对称受击过渡曲线。",
+      "metrics": [
+        {
+          "k": "物理表现",
+          "v": "预警紧张颤抖 → 满格瞬时压扁（1.52, 0.38, 1.52）→ 强力回弹"
+        },
+        {
+          "k": "对应意见",
+          "v": "高空重压已统一接入「白→暖红→白」受击曲线"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距实机动图 · 高空砸扁",
+          "caption": "DM05 高空下砸把白模靶子砸扁挤压",
+          "anim": "assets/media/dm05_skyslam_mc.webp",
+          "poster": "assets/posters/dm05_skyslam_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM06",
+      "section": "dummies",
+      "name": "扇形顺劈横扫（AC08 × 扇弧 3 靶错拍扫飞）",
+      "asset_id": "Dummy_AC08_ConeSweep",
+      "badge": "R4 统一 · 白→暖红→白",
+      "category": "预警与重击",
+      "size": "重型长方体横扫 3 目标",
+      "summary": "施法长方体蓄力后向前猛冲，双层宽幅弯月重斩横扫 75° 扇区内 3 枚白体靶子，按 0.04s 刀光扫过先后顺序依次横甩击飞！ 【R4 统一】扇区 3 靶随刀光错拍依次打出「白→暖珊瑚红→白」受击波浪。",
+      "metrics": [
+        {
+          "k": "多靶节奏",
+          "v": "左→中→右 0.04s 错拍依次吃刀横飞，强化顺劈挥砍感"
+        },
+        {
+          "k": "对应意见",
+          "v": "扇形顺劈已统一接入「白→暖红→白」受击曲线"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距实机动图 · 扇形横扫",
+          "caption": "DM06 扇形顺劈连锁击飞 3 白模",
+          "anim": "assets/media/dm06_cone_mc.webp",
+          "poster": "assets/posters/dm06_cone_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM07",
+      "section": "dummies",
+      "name": "直线贯穿多米诺（AC09 × 纵队 3 靶依次挑飞）",
+      "asset_id": "Dummy_AC09_LineDomino",
+      "badge": "R4 统一 · 白→暖红→白",
+      "category": "预警与重击",
+      "size": "小方块 → 胶囊 → 重长方体 纵队",
+      "summary": "3D 破地光矛沿直线走廊高速穿行，沿途排列的小方块、中胶囊与重型长方体随矛尖掠过逐一左右挑飞翻仰，呈现爽快的穿刺多米诺手感！ 【R4 统一】纵队 3 靶随光矛穿刺逐个呈现「白→暖红→白」连锁过渡。",
+      "metrics": [
+        {
+          "k": "对应意见",
+          "v": "所有受伤均已统一接入「白→暖红→白」三段曲线"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距实机动图 · 直线穿刺",
+          "caption": "DM07 直线光矛贯穿挑飞 3 纵队靶子",
+          "anim": "assets/media/dm07_line_mc.webp",
+          "poster": "assets/posters/dm07_line_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM08",
+      "section": "dummies",
+      "name": "三合一 3★ 升星蜕变（AC11 × 3 白块合体变大）",
+      "asset_id": "Dummy_AC11_StarUp3Merge",
+      "badge": "已通过 · 冻结原样",
+      "category": "升星与辅助",
+      "size": "3 小方块 → 1.46× 3★ 大方块",
+      "summary": "左右两枚 1★ 白色方块泛金缩小、沿高抛弧线吸入中心方块；融合爆发瞬间中心白块凌空跃起拉伸并升级变大至 1.46 倍体格，头顶 3★ 雕金皇冠落地回弹！",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 1 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度实机动图 · 三合一升星",
+          "caption": "DM08 三白方块真实融合变大 3★",
+          "anim": "assets/media/dm08_starup3_lo.webp",
+          "poster": "assets/posters/dm08_starup3_lo.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM09",
+      "section": "dummies",
+      "name": "回血治疗反馈（AC14 V5 × 胶囊欢快轻跃）",
+      "asset_id": "Dummy_AC14_HealBounce",
+      "badge": "已通过 · 冻结原样",
+      "category": "升星与辅助",
+      "size": "白色胶囊靶子 + V5 上浮翡翠+",
+      "summary": "翠绿光幕与莲叶绽放瞬间，白色胶囊轻快弹性上跃并泛起温润翡翠微光，头顶缩小的中心翡翠 `+` 缓缓上浮渐缩消失，比例清透舒服。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 1 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度实机动图 · 回血轻跃",
+          "caption": "DM09 胶囊靶子吃回血 V5 实机效果",
+          "anim": "assets/media/dm09_heal_lo.webp",
+          "poster": "assets/posters/dm09_heal_lo.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM10",
+      "section": "dummies",
+      "name": "护盾三体型自适应 & 破盾受击（AC15 × 小方块 / 巨长方体 / 胶囊破盾）",
+      "asset_id": "Dummy_AC15_MultiSizeShield",
+      "badge": "已通过 · 冻结原样",
+      "category": "升星与辅助",
+      "size": "小方块 0.46m · 巨长方体 0.84×1.56m · 胶囊破盾",
+      "summary": "直观验证 AC15 单位尺寸参数化 API：图 1 紧贴小型白立方体；图 2 自动放大宽高完整罩住巨型白长方体；图 3 中型白胶囊持盾→破盾 20 枚碎晶炸裂并吃冰白后坐震动！",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 1 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "小方块贴合护盾",
+          "caption": "DM10 小白立方体紧贴切面晶盾",
+          "anim": "assets/media/dm10_shield_cube.webp",
+          "poster": "assets/posters/dm10_shield_cube.webp"
+        },
+        {
+          "label": "巨型长方体护盾",
+          "caption": "DM11 巨型白长方体自动放大护盾",
+          "anim": "assets/media/dm11_shield_giant.webp",
+          "poster": "assets/posters/dm11_shield_giant.webp"
+        },
+        {
+          "label": "胶囊持盾→破盾受击",
+          "caption": "DM12 中白胶囊持盾到碎盾后坐",
+          "anim": "assets/media/dm12_shield_brk.webp",
+          "poster": "assets/posters/dm12_shield_brk.webp"
+        }
+      ]
+    },
+    {
+      "id": "DM11",
+      "section": "dummies",
+      "name": "玩偶淘汰退场 · 3D 发光金边消融 + 棉云（Dummy_AC16_UnitKO_Dissolve）",
+      "asset_id": "Dummy_AC16_UnitKO_Dissolve",
+      "badge": "R3 精修 · 白红过渡+3D消融",
+      "category": "升星与辅助",
+      "size": "红闪受击 → 0.56s 双面 3D 金边消融 → 棉云退场",
+      "summary": "为白模着色器新增双面中空 3D 程序化云团噪声消融管线（ShadowCaster 投影同步裁剪消失）：0.00–0.08s 吃致命一击红闪受挫 → 0.08–0.64s 白色胶囊微微上浮，表面泛起明亮暖金发光轮廓孔洞自上而下有机侵蚀消融，并在消融中后段由蓬松棉云与袅袅轻烟顺势包裹带走，彻底告别硬切消失！",
+      "metrics": [
+        {
+          "k": "节奏衔接",
+          "v": "白→暖红致命受击（0.12s）→ 双面中空 3D 金边消融（0.56s）→ 棉云轻烟退场"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度实机动图 · KO 消失",
+          "caption": "DM13 白胶囊靶子化烟消失",
+          "anim": "assets/media/dm13_ko_lo.webp",
+          "poster": "assets/posters/dm13_ko_lo.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC01",
+      "section": "vfx",
+      "name": "六角蜂巢战术棋盘 & 六邻射程高亮",
+      "asset_id": "Vfx_AC01_HexBoard",
+      "badge": "R1 待定 · 冻结未动",
+      "category": "棋盘与布阵",
+      "size": "6×4 格 · R=0.72m",
+      "summary": "按评审要求保持 R1 待定状态未做改动。",
+      "metrics": [
+        {
+          "k": "本轮状态",
+          "v": "待定冻结（未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 激活格呼吸",
+          "caption": "AC01 微距循环动图",
+          "anim": "assets/media/ac01_hex_mc.webp",
+          "poster": "assets/posters/ac01_hex_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 6×4 蜂巢",
+          "caption": "AC01 总览循环动图",
+          "anim": "assets/media/ac01_hex_ov.webp",
+          "poster": "assets/posters/ac01_hex_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC02",
+      "section": "vfx",
+      "name": "方格战棋棋盘（Square Grid）",
+      "asset_id": "Vfx_AC02_SquareBoard",
+      "badge": "已通过 · 冻结原样",
+      "category": "棋盘与布阵",
+      "size": "6×4 格 · 圆角方格",
+      "summary": "按评审要求保持 R1 待定状态未做改动。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "总览 GIF · 方格战棋",
+          "caption": "AC02 方格棋盘循环动图",
+          "anim": "assets/media/ac02_sq_ov.webp",
+          "poster": "assets/posters/ac02_sq_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC03",
+      "section": "vfx",
+      "name": "近战普通斩击（Melee Normal Slash V2）",
+      "asset_id": "Vfx_AC03_MeleeSlash_V2",
+      "badge": "已通过 · 冻结原样",
+      "category": "近战与受击",
+      "size": "3D 拱曲单斩 · 0.45s",
+      "summary": "换用 AC04 同源 3D 拱曲手绘笔触刀光曲面（奶白瓷釉单斩，弧尾自然拉丝尖收，绝无平切），命中触发手绘冲击闪、6 团方向性五瓣后坐烟云与 8 枚弹跳碎星，与暴击重斩拉开清晰轻重层级。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R2 低角度 GIF · 立体挥斩",
+          "caption": "AC03 V2 低角度检视 3D 弧面与后坐尘团",
+          "anim": "assets/media/ac03_r2_lo.webp",
+          "poster": "assets/posters/ac03_r2_lo.webp"
+        },
+        {
+          "label": "R2 微距 GIF · 打击节奏",
+          "caption": "AC03 V2 微距循环动图",
+          "anim": "assets/media/ac03_r2_mc.webp",
+          "poster": "assets/posters/ac03_r2_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC04",
+      "section": "vfx",
+      "name": "暴击重斩 & 立体气浪冲击（Crit Heavy Cleave V2）",
+      "asset_id": "Vfx_AC04_CritSlash_V2",
+      "badge": "已通过 · 冻结标杆",
+      "category": "近战与受击",
+      "size": "3D 拱曲双斩 · 0.65s",
+      "summary": "Round 2 已审定通过并冻结原样保留。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "已通过（冻结战斗打击标杆）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R2 低角度 GIF · 已通过",
+          "caption": "AC04 V2 低角度（已通过冻结）",
+          "anim": "assets/media/ac04_r2_lo.webp",
+          "poster": "assets/posters/ac04_r2_lo.webp"
+        },
+        {
+          "label": "R2 微距 GIF · 已通过",
+          "caption": "AC04 V2 微距（已通过冻结）",
+          "anim": "assets/media/ac04_r2_mc.webp",
+          "poster": "assets/posters/ac04_r2_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC05",
+      "section": "vfx",
+      "name": "远程轻弹道 · 林风飞梭（Ranged Forest Wind-Dart V2）",
+      "asset_id": "Vfx_AC05_RangedBolt_V2",
+      "badge": "已通过 · 冻结原样",
+      "category": "弹道与投射",
+      "size": "3D 棱面风梭 + 扰动拖尾",
+      "summary": "彻底删除圆球弹头与 2D 落地圆圈！出手加瞬时风压闪光与 4 团后坐气烟；弹头改 3D 雕琢双翼棱面风梭；飞行轨迹带横向气流蛇行扰动 + 双层交叉扭转丝绸拖尾沿路飘洒嫩叶与风尘；命中触发手绘冲击闪 + 7 团方向性爆推烟云 + 11 枚弹跳碎星与叶片。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R2 微距 GIF · 发射到击穿",
+          "caption": "AC05 V2 完整起手→扰动飞行→立体命中动图",
+          "anim": "assets/media/ac05_r2_mc.webp",
+          "poster": "assets/posters/ac05_r2_mc.webp"
+        },
+        {
+          "label": "R2 总览 GIF · 跨格弹道",
+          "caption": "AC05 V2 棋盘俯视尺度动图",
+          "anim": "assets/media/ac05_r2_ov.webp",
+          "poster": "assets/posters/ac05_r2_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC06",
+      "section": "vfx",
+      "name": "烈焰炎阳法球 · 3D 体积火舌爆炎（Blazing Fireball V4）",
+      "asset_id": "Vfx_AC06_ExplodingOrb_V4",
+      "badge": "已通过 · 冻结原样",
+      "category": "弹道与投射",
+      "size": "3D 烈焰水滴壳 + 8 舌爆炎 + 暖烟火星",
+      "summary": "彻底重做为真正的绘本风 3D 体积烈焰！新增 Mode 8 猩红→亮橙→紧致金芯黑体火焰着色器；飞行期包裹双层 3D 跃动火焰水滴壳 + 烈焰丝带 + 沿途不断脱落跃动小火苗与红金火星；落地爆发 3D 翻涌火球核心 + 8 道向四周卷曲升腾的 3D 火焰舌 + 暖灰燃烟与 26 枚弹跳火星（零圆圈、零塑料光球）。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 4 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R4 微距 GIF · 烈焰法球爆炎",
+          "caption": "AC06 V4 烈焰飞驰→8 舌 3D 体积火球爆发完整动图",
+          "anim": "assets/media/ac06_r2_mc.webp",
+          "poster": "assets/posters/ac06_r2_mc.webp"
+        },
+        {
+          "label": "R4 总览 GIF · 棋盘火球炸场",
+          "caption": "AC06 V4 棋盘俯视烈焰爆破动图",
+          "anim": "assets/media/ac06_r2_ov.webp",
+          "poster": "assets/posters/ac06_r2_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC07",
+      "section": "vfx",
+      "name": "圆形重击预警 → 高空高速垂直下砸（Sky-Slam V4）",
+      "asset_id": "Vfx_AC07_TelegraphCircle_V4",
+      "badge": "已通过 · 冻结原样",
+      "category": "技能预警与重击",
+      "size": "4.45m 高空垂直俯冲 + 气浪压扁砸坑",
+      "summary": "针对「没有下砸感」新增完整的高空坠击前戏与物理压碎反馈！圆形预警充能至 72% 瞬间，高空 4.45m 处呼啸俯冲出一道炽金熔岩棱锤核心 + 双层流线气动高速俯冲冲击锥（Mode 9 向下狂飙速度线），在满格 100% 瞬间精准砸入圆心并猛烈压扁气浪，向地面水平挤爆出 19 团错落砸地尘浪 + 深压草坪焦坑 + 22 块高抛碎石与炽金碎片！",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 4 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R4 微距 GIF · 高空俯冲砸地",
+          "caption": "AC07 V4 高空俯冲冲击锥砸入红圈圆心→压扁爆尘完整动图",
+          "anim": "assets/media/ac07_r2_mc.webp",
+          "poster": "assets/posters/ac07_r2_mc.webp"
+        },
+        {
+          "label": "R4 总览 GIF · 全盘坠击重量感",
+          "caption": "AC07 V4 棋盘总览视角清晰可见高空垂直砸落轨线",
+          "anim": "assets/media/ac07_r2_ov.webp",
+          "poster": "assets/posters/ac07_r2_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC08",
+      "section": "vfx",
+      "name": "扇形顺劈预警 → 3D 扇面重型横扫（Cone Cleave V2）",
+      "asset_id": "Vfx_AC08_TelegraphCone_V2",
+      "badge": "已通过 · 冻结原样",
+      "category": "技能预警与重击",
+      "size": "R=2.05m · 75° 扇面 3D 重斩",
+      "summary": "修正扇形朝向坐标系与高对比径向充能推进；满格引爆彻底摒弃原点炸圆环，改为沿 75° 扇区精准挥出双层宽幅 3D 拱曲手绘重斩刀光 + 扇内三点递进焦痕压草 + 14 团方向性爆推烟云与 16 枚前射碎晶。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 4 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R2 微距 GIF · 扇区顺劈",
+          "caption": "AC08 V2 扇形蓄力→双层 3D 扇面横扫动图",
+          "anim": "assets/media/ac08_r2_mc.webp",
+          "poster": "assets/posters/ac08_r2_mc.webp"
+        },
+        {
+          "label": "R2 总览 GIF · 前排覆盖",
+          "caption": "AC08 V2 棋盘总览循环动图",
+          "anim": "assets/media/ac08_r2_ov.webp",
+          "poster": "assets/posters/ac08_r2_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC09",
+      "section": "vfx",
+      "name": "直线穿透预警 → 3D 贯穿光矛破地（Line Piercing Lance V2）",
+      "asset_id": "Vfx_AC09_TelegraphLine_V2",
+      "badge": "已通过 · 冻结原样",
+      "category": "技能预警与重击",
+      "size": "宽 0.96m × 长 3.7m 贯穿光矛",
+      "summary": "彻底修正 AppendPatch 的 yaw 旋转符号，预警条 100% 精准从施法格直指目标格，内部新增滚动前进方向箭头（>>>）；满格引爆彻底删掉圆环，改为 3D 雕琢棱面光矛携双层炽金丝带高速沿直线破地贯穿，沿途连续翻起焦痕压草、立体烟云与弹跳碎石。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R2 微距 GIF · 精准贯穿",
+          "caption": "AC09 V2 直线箭头预警→3D 破地光矛贯穿动图",
+          "anim": "assets/media/ac09_r2_mc.webp",
+          "poster": "assets/posters/ac09_r2_mc.webp"
+        },
+        {
+          "label": "R2 总览 GIF · 全盘直线",
+          "caption": "AC09 V2 棋盘总览循环动图",
+          "anim": "assets/media/ac09_r2_ov.webp",
+          "poster": "assets/posters/ac09_r2_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC10",
+      "section": "vfx",
+      "name": "三合一升星 · 2★ 鎏银双星（True 3-into-1 2★ V2）",
+      "asset_id": "Vfx_AC10_StarUp2_V2",
+      "badge": "已通过 · 冻结原样",
+      "category": "升星与成长",
+      "size": "3 跃融合 → ★★ 鎏银徽 + 银座",
+      "summary": "遵循已通过的 AC11 三合一仪式体系并拉开清晰阶梯：三枚 3D 棱面银星高抛磁吸合一 → 绽放一体雕琢的 3D 鎏银香槟 ★★ 双星徽与新月托弓 + 纤细鎏银莲花底座 + 轻盈单层月光垂直光幕 + 缓升小银星与珠光花瓣。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R2 低角度 GIF · 鎏银双星",
+          "caption": "AC10 V2 低角度立体检视 ★★ 鎏银徽与底座",
+          "anim": "assets/media/ac10_r2_lo.webp",
+          "poster": "assets/posters/ac10_r2_lo.webp"
+        },
+        {
+          "label": "R2 微距 GIF · 完整三合一",
+          "caption": "AC10 V2 微距完整升星动图",
+          "anim": "assets/media/ac10_r2_mc.webp",
+          "poster": "assets/posters/ac10_r2_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC11",
+      "section": "vfx",
+      "name": "三合一 3★ 满星雕金升星（True 3-into-1 3★ V3）",
+      "asset_id": "Vfx_AC11_StarUp3_V3",
+      "badge": "已通过 · 冻结标杆",
+      "category": "升星与成长",
+      "size": "3 跃融合 → ★★★ 皇冠徽 + 金座",
+      "summary": "Round 2.1 已审定通过并冻结原样保留。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "已通过（冻结成长仪式标杆）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "V3 低角度 GIF · 已通过",
+          "caption": "AC11 V3 低角度（已通过冻结）",
+          "anim": "assets/media/ac11_r2_lo.webp",
+          "poster": "assets/posters/ac11_r2_lo.webp"
+        },
+        {
+          "label": "V3 微距 GIF · 已通过",
+          "caption": "AC11 V3 微距（已通过冻结）",
+          "anim": "assets/media/ac11_r2_mc.webp",
+          "poster": "assets/posters/ac11_r2_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC12",
+      "section": "vfx",
+      "name": "小小英雄 / 棋盘升级波纹（Level-Up Laurel Waves V3）",
+      "asset_id": "Vfx_AC12_LevelUp_V3",
+      "badge": "已通过 · 冻结原样",
+      "category": "升星与成长",
+      "size": "3 层错拍雕金桂冠环 + 双翼金徽",
+      "summary": "彻底删掉奇怪的横纹丝带环！改为三道错拍（0 / 0.11 / 0.22s）接力升腾旋转的 3D 雕塑雕金桂叶花冠波环（金属折面反光）+ 中心 3D 雕金双翼升级箭头徽章 + 垂直阳光柔幕与 16 枚上升金星嫩瓣。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R3 低角度 GIF · 桂冠波+金徽",
+          "caption": "AC12 V3 低角度检视三层错拍雕金桂叶环与双翼徽",
+          "anim": "assets/media/ac12_r2_lo.webp",
+          "poster": "assets/posters/ac12_r2_lo.webp"
+        },
+        {
+          "label": "R3 微距 GIF · 升级全流程",
+          "caption": "AC12 V3 微距循环动图",
+          "anim": "assets/media/ac12_r2_mc.webp",
+          "poster": "assets/posters/ac12_r2_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC13",
+      "section": "vfx",
+      "name": "羁绊连线激活（Trait Synergy Links）",
+      "asset_id": "Vfx_AC13_SynergyLinks",
+      "badge": "已通过 · 冻结原样",
+      "category": "羁绊与状态",
+      "size": "3 棋子拱弧流动丝带",
+      "summary": "按评审要求保持 R1 待定状态未做改动。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "总览 GIF · 三子羁绊",
+          "caption": "AC13 总览循环动图",
+          "anim": "assets/media/ac13_syn_ov.webp",
+          "poster": "assets/posters/ac13_syn_ov.webp"
+        },
+        {
+          "label": "微距 GIF · 拱弧丝带",
+          "caption": "AC13 微距循环动图",
+          "anim": "assets/media/ac13_syn_mc.webp",
+          "poster": "assets/posters/ac13_syn_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC14",
+      "section": "vfx",
+      "name": "回血治疗 · 中心翡翠十字缓缓上升渐隐（Lush Emerald Heal V5）",
+      "asset_id": "Vfx_AC14_Heal_V5",
+      "badge": "R5 精修 · 缩小+上升渐隐",
+      "category": "羁绊与状态",
+      "size": "中心 0.27m 翡翠 `+` 轻盈上浮消失 + 翠幕莲座",
+      "summary": "按 Round 4 反馈精准精修：将正中心 3D 翡翠玉雕 `+` 缩小约 30%（0.39m → 0.27m），改为自翠绿光幕中段（+0.54m）轻盈起升至 +1.35m，并随上升过程采用平滑 ShrinkPopCurve 柔和渐缩消失，与外圈 6 枚错落上升的小玉雕 `+`、浓郁翠绿光幕及 3D 莲叶花环节奏完全统一。",
+      "metrics": [
+        {
+          "k": "对应 R4 意见",
+          "v": "缩小尺寸（0.39m → 0.27m）+ 改缓慢上浮（+0.54m → +1.35m）并平滑渐缩消失"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R5 低角度 GIF · 上升渐隐精修",
+          "caption": "AC14 V5 低角度完整观察中心翡翠 `+` 缩小后缓缓上升渐缩消失",
+          "anim": "assets/media/ac14_r2_lo.webp",
+          "poster": "assets/posters/ac14_r2_lo.webp"
+        },
+        {
+          "label": "R5 微距 GIF · 实战视角",
+          "caption": "AC14 V5 等距实战视角循环动图",
+          "anim": "assets/media/ac14_r2_mc.webp",
+          "poster": "assets/posters/ac14_r2_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC15",
+      "section": "vfx",
+      "name": "棱角切面六角琉璃护盾 & 破盾（Chiseled Crystal Shield V3 · 尺寸自适应 API）",
+      "asset_id": "Vfx_AC15_HexShield_V3",
+      "badge": "已通过 · 尺寸 API 已升级",
+      "category": "羁绊与状态",
+      "size": "低多边形切面六角晶盾 + 20 碎晶板",
+      "summary": "视觉已通过并冻结原样；底层 API（SetUnitShield & EmitShieldBreak）已扩展支持显式传入 unitRadiusM（0.25–2.40m）与 unitHeightM（0.35–3.60m），破盾碎晶范围与高度同步自适应不同体型棋子。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "视觉已通过冻结 + 单位尺寸自适应 API 已就绪"
+        },
+        {
+          "k": "适配接口",
+          "v": "SetUnitShield(visible, pos, unitRadiusM, pulse, unitHeightM) / EmitShieldBreak(pos, unitRadiusM, unitHeightM)"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R3 低角度 GIF · 硬朗切面晶盾",
+          "caption": "AC15 V3 棱角分明的切面六角琉璃盾（已去圆润）",
+          "anim": "assets/media/ac15_r2_shd.webp",
+          "poster": "assets/posters/ac15_r2_shd.webp"
+        },
+        {
+          "label": "R2 低角度 GIF · 破盾琉璃碎晶",
+          "caption": "AC15 破盾爆裂（20 枚薄片碎晶翻滚弹跳）",
+          "anim": "assets/media/ac15_r2_brk.webp",
+          "poster": "assets/posters/ac15_r2_brk.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC16",
+      "section": "vfx",
+      "name": "棋子淘汰轻噗（Cozy Doll Poof KO V2）",
+      "asset_id": "Vfx_AC16_UnitKO_V2",
+      "badge": "已通过 · 冻结原样",
+      "category": "战斗结算",
+      "size": "11 团蓬松棉云 + 袅袅盘旋轻烟",
+      "summary": "彻底删除僵硬扁平白色贴纸环！改为童话玩偶「噗」一声化作 11 团大小错落的五瓣暖白蓬松棉云膨胀卷散，云团中心优雅升起两缕柔滑倾斜盘旋的淡奶白轻烟丝带，伴随 6 枚微光小金星与落瓣飘散。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R2 低角度 GIF · 棉云轻烟",
+          "caption": "AC16 V2 低角度检视棉云噗散与盘旋轻烟",
+          "anim": "assets/media/ac16_r2_lo.webp",
+          "poster": "assets/posters/ac16_r2_lo.webp"
+        },
+        {
+          "label": "R2 微距 GIF · 玩偶退场",
+          "caption": "AC16 V2 微距循环动图",
+          "anim": "assets/media/ac16_r2_mc.webp",
+          "poster": "assets/posters/ac16_r2_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "AC17",
+      "section": "vfx",
+      "name": "回合胜利 · 3D 雕金桂冠 & 花瓣礼花喷泉（Round Victory V3）",
+      "asset_id": "Vfx_AC17_VictoryWave_V3",
+      "badge": "已通过 · 冻结原样",
+      "category": "战斗结算",
+      "size": "3D 雕金桂冠星徽 + 柔和金光 + 54 瓣礼花",
+      "summary": "彻底删掉奇怪的横纹丝带环！改为棋盘中心升起雕塑级 3D 鎏金胜利桂冠与主星徽 + 宽幅垂直荣耀阳光幕 + 柔和无硬边的草坪暖金日光漫射（Mode 7）+ 10 团柔暖礼花棉云 + 三波接力喷涌的 54 枚立体花瓣与金星礼花雨。",
+      "metrics": [
+        {
+          "k": "评审结论",
+          "v": "Round 3 已通过（冻结未改动）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "R3 低角度 GIF · 胜利桂冠礼花",
+          "caption": "AC17 V3 低角度检视 3D 雕金桂冠与三波花瓣礼花",
+          "anim": "assets/media/ac17_r2_lo.webp",
+          "poster": "assets/posters/ac17_r2_lo.webp"
+        },
+        {
+          "label": "R3 总览 GIF · 全盘盛大胜利",
+          "caption": "AC17 V3 棋盘俯视盛大庆祝动图",
+          "anim": "assets/media/ac17_r2_ov.webp",
+          "poster": "assets/posters/ac17_r2_ov.webp"
+        }
+      ]
+    }
+  ]
+}

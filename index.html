@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GardenAutoChess · 自走棋 3D 特效动图库</title>
+  <meta name="description" content="GardenAutoChess 绘本风自走棋 3D 体积特效与白模打击感 20 FPS 循环动图展示库">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-tag">GARDEN AUTO-CHESS · VFX ARCHIVE</span>
+        </div>
+        <div class="hero-actions">
+          <button id="playModeBtn" class="ghost-btn" title="切换全部自动循环或仅悬停播放">▶ 全部自动播放</button>
+          <button id="themeBtn" class="ghost-btn" title="切换日光草坪 / 暗色影院背景">🌙 暗色影院</button>
+        </div>
+      </div>
+      <h1 id="pageTitle">GardenAutoChess · 自走棋 3D 特效动图库</h1>
+      <p id="pageSubtitle" class="hero-sub">绘本风 3D 体积手绘材质 · 单 DrawCall 矢量 SDF + 雕塑几何 · 白模靶子打击感实机全收录</p>
+      <div id="statsRow" class="stats-row"></div>
+      <section class="highlights-wrap">
+        <div class="sec-head">
+          <span class="sec-kicker">精选高光 · HERO REEL</span>
+          <span class="sec-hint">点击任意动图可进入大图影院视图（支持 ← / → 切换）</span>
+        </div>
+        <div id="highlightsGrid" class="highlights-grid"></div>
+      </section>
+    </div>
+  </header>
+
+  <nav class="toolbar" id="toolbar">
+    <div class="wrap toolbar-inner">
+      <div class="seg-tabs" role="tablist">
+        <button class="seg-btn active" data-sec="all">全部收录 <span class="cnt" id="cntAll">28</span></button>
+        <button class="seg-btn" data-sec="dummies">⚔️ 白模打击感实机 <span class="cnt" id="cntDm">11</span></button>
+        <button class="seg-btn" data-sec="vfx">✨ 全量特效库 AC01–17 <span class="cnt" id="cntVfx">17</span></button>
+      </div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索编号、技能或关键词（如 火球 / 下砸 / 消融 / 护盾 / 3★）...">
+      </div>
+    </div>
+    <div class="wrap cat-bar" id="catBar"></div>
+  </nav>
+
+  <main class="wrap main-grid-wrap">
+    <div id="galleryGrid" class="gallery-grid"></div>
+    <div id="emptyState" class="empty-state" hidden>没有找到匹配的特效动图，换个关键词或分类试试。</div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>GardenAutoChess · Unity 6000.3 URP 独立自走棋特效工坊导出 · 640×400 · 20 FPS WebP 循环动图</span>
+      <span id="footerCount"></span>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog">
+    <div class="lb-backdrop" id="lbBackdrop"></div>
+    <div class="lb-dialog">
+      <div class="lb-head">
+        <div class="lb-title-group">
+          <span id="lbCode" class="code-pill"></span>
+          <h2 id="lbTitle"></h2>
+          <span id="lbBadge" class="badge-pill"></span>
+        </div>
+        <div class="lb-head-btns">
+          <button id="lbCopyLink" class="ghost-btn">🔗 复制直链</button>
+          <a id="lbDownload" class="ghost-btn" download>⬇ 下载动图</a>
+          <button id="lbClose" class="icon-btn" aria-label="关闭">✕</button>
+        </div>
+      </div>
+      <div class="lb-stage-wrap">
+        <button id="lbPrev" class="nav-arrow left" aria-label="上一个">‹</button>
+        <img id="lbImg" alt="">
+        <button id="lbNext" class="nav-arrow right" aria-label="下一个">›</button>
+      </div>
+      <div id="lbClips" class="lb-clips"></div>
+      <div class="lb-meta">
+        <p id="lbSummary" class="lb-summary"></p>
+        <div id="lbMetrics" class="lb-metrics"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
