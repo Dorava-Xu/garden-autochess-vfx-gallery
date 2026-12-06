@@ -18,13 +18,16 @@
     $("#pageSubtitle").textContent = state.data.subtitle;
     const st = state.data.stats;
     $("#cntAll").textContent = state.data.items.length;
+    if ($("#cntPg")) $("#cntPg").textContent = st.polyomino_count || 0;
+    if ($("#cntBc")) $("#cntBc").textContent = st.building_count || 0;
     $("#cntDm").textContent = st.dummy_count;
     $("#cntVfx").textContent = st.vfx_count;
     $("#statsRow").innerHTML = [
-      `<b>${st.dummy_count} 项</b>白模打击感实机`,
-      `<b>${st.vfx_count} 项</b>全量自走棋特效 (AC01–AC17)`,
-      `<b>${st.clip_count} 组</b>无损感循环动图`,
-      `<b>${st.resolution}</b> · ${st.fps} FPS WebP`,
+      `<b>${st.polyomino_count || 0} 项</b>多格建筑特效 (PG)`,
+      `<b>${st.building_count || 0} 项</b>建筑对攻特效 (BC)`,
+      `<b>${st.dummy_count} 项</b>白模打击感 (DM)`,
+      `<b>${st.vfx_count} 项</b>基础自走棋特效 (AC)`,
+      `<b>${st.clip_count} 组</b>${st.resolution} · ${st.fps} FPS WebP`,
     ].map(h => `<span class="stat-pill">${h}</span>`).join("");
 
     renderHighlights();

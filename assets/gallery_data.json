@@ -1,44 +1,500 @@
 {
-  "title": "GardenAutoChess · 自走棋 3D 特效动图库",
-  "subtitle": "绘本风 3D 体积手绘材质 · 单 DrawCall 矢量 SDF + 雕塑几何 · 白模靶子打击感实机全收录",
+  "title": "GardenAutoChess · 网格多格建筑 & 自走棋 3D 特效动图库",
+  "subtitle": "方形网格俄罗斯方块多格建筑（PG01–08）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
   "stats": {
-    "vfx_count": 17,
+    "polyomino_count": 7,
+    "building_count": 8,
     "dummy_count": 11,
-    "clip_count": 46,
+    "vfx_count": 17,
+    "clip_count": 76,
     "fps": 20,
     "resolution": "640×400"
   },
   "highlights": [
     {
-      "id": "DM02",
-      "title": "暴击重斩 · 白→暖红→白顿帧",
-      "tag": "近战打击感",
-      "anim": "assets/media/dm02_crit_lo.webp",
-      "poster": "assets/posters/dm02_crit_lo.webp"
+      "id": "PG08",
+      "title": "多格自适应冰封 & 护盾",
+      "tag": "俄罗斯方块多格",
+      "anim": "assets/media/pg08_adapt_mc.webp",
+      "poster": "assets/posters/pg08_adapt_mc.webp"
     },
     {
-      "id": "DM05",
-      "title": "高空下砸 · 靶子直接砸扁！",
-      "tag": "重压挤压",
-      "anim": "assets/media/dm05_skyslam_mc.webp",
-      "poster": "assets/posters/dm05_skyslam_mc.webp"
+      "id": "PG05",
+      "title": "2×2 金库 3D 浮雕金币喷泉",
+      "tag": "经济产出",
+      "anim": "assets/media/pg05_coins_lo.webp",
+      "poster": "assets/posters/pg05_coins_lo.webp"
     },
     {
-      "id": "AC06",
-      "title": "烈焰炎阳法球 · 8 舌 3D 体积火",
-      "tag": "3D 体积火焰",
-      "anim": "assets/media/ac06_r2_mc.webp",
-      "poster": "assets/posters/ac06_r2_mc.webp"
+      "id": "BC04",
+      "title": "真实冰川冰封 V2 · 双面折射",
+      "tag": "冰川材质",
+      "anim": "assets/media/bc04_frost_lo.webp",
+      "poster": "assets/posters/bc04_frost_lo.webp"
     },
     {
-      "id": "DM11",
-      "title": "玩偶淘汰 KO · 3D 发光金边消融",
-      "tag": "中空消融",
-      "anim": "assets/media/dm13_ko_lo.webp",
-      "poster": "assets/posters/dm13_ko_lo.webp"
+      "id": "PG07",
+      "title": "迫击炮高抛烈焰轰击 T 型要塞",
+      "tag": "多格重火雨",
+      "anim": "assets/media/pg07_mortar_mc.webp",
+      "poster": "assets/posters/pg07_mortar_mc.webp"
     }
   ],
   "items": [
+    {
+      "id": "PG01",
+      "section": "polyomino",
+      "name": "多格异形落盘预览 & 冲突红闪（Polyomino Preview & Conflict）",
+      "asset_id": "Vfx_PG01_PolyominoPreview",
+      "badge": "已审定 · 基线",
+      "category": "建造与布局交互",
+      "size": "L 型精确外轮廓 + 冲突红格 + 90° 旋转落位",
+      "summary": "拖拽俄罗斯方块建筑时最核心的交互反馈：合法空位显示翠绿精确外轮廓与贴边邻接预览光缝；移入重叠格瞬间全轮廓闪红、冲突格高频警报并触发被撞建筑抖动拒绝；回正后弹性 90° 旋转落子。",
+      "metrics": [
+        {
+          "k": "算法能力",
+          "v": "自动提取任意多格形状真实外边界（支持 1×1 / 1×2 / 2×2 / L / T / Z）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 绿→红→落位",
+          "caption": "PG01 完整演示合法绿框、冲突红闪拒落与旋转落子",
+          "anim": "assets/media/pg01_preview_mc.webp",
+          "poster": "assets/posters/pg01_preview_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 棋盘视野",
+          "caption": "PG01 方形棋盘全局落盘预览",
+          "anim": "assets/media/pg01_preview_ov.webp",
+          "poster": "assets/posters/pg01_preview_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG02",
+      "section": "polyomino",
+      "name": "多格异形建筑整体落盘建造（Polyomino Multi-Cell Drop）",
+      "asset_id": "Vfx_PG02_PolyominoDrop",
+      "badge": "已审定 · 基线",
+      "category": "建造与布局交互",
+      "size": "4 格 L 型整体砸盘 + 沿外轮廓喷尘 + 逐格压草",
+      "summary": "4 格连体台阶 L 型工坊从 1.8m 整体坠落砸盘：每个实际占据方格独立压凹草坪，尘云与木石金星严格沿 L 型真实外边界向外喷涌，并升起贴合 L 型外轮廓的鎏金光幕（彻底告别单一圆圈）。",
+      "metrics": [
+        {
+          "k": "轮廓精度",
+          "v": "内部共享边不喷尘，仅沿真实外围边释放冲击烟云"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 外轮廓喷尘",
+          "caption": "PG02 低角度特写检视 L 型建筑整体挤压与外沿烟云",
+          "anim": "assets/media/pg02_drop_lo.webp",
+          "poster": "assets/posters/pg02_drop_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 格网落位",
+          "caption": "PG02 实战视角多格落盘",
+          "anim": "assets/media/pg02_drop_mc.webp",
+          "poster": "assets/posters/pg02_drop_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG03",
+      "section": "polyomino",
+      "name": "共享格边邻接光缝传导（Shared-Edge Adjacency Seam）",
+      "asset_id": "Vfx_PG03_SharedEdgeSeam",
+      "badge": "已审定 · 基线",
+      "category": "网格关系联动",
+      "size": "真实贴合格边 Mode 14 焊缝光墙 + 3D ↑",
+      "summary": "专为俄罗斯方块紧邻拼装玩法定制！中心 L 型工坊触发时，仅在与左侧 1×2 高塔、右侧 1×2 工房、下方 1×1 炮台真正紧贴的共享格边燃起金色焊缝光墙与火花，随即邻接建筑齐跃并升起 3D 雕金 ↑。",
+      "metrics": [
+        {
+          "k": "策略可读性",
+          "v": "一眼看清「拼在哪条边上 → 激活了哪几座贴边建筑」"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 贴边焊缝",
+          "caption": "PG03 低角度检视两建筑接缝处的金色流光焊缝",
+          "anim": "assets/media/pg03_seam_lo.webp",
+          "poster": "assets/posters/pg03_seam_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 多邻联动",
+          "caption": "PG03 4 座咬合建筑同步联动效果",
+          "anim": "assets/media/pg03_seam_mc.webp",
+          "poster": "assets/posters/pg03_seam_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG04",
+      "section": "polyomino",
+      "name": "行 / 列 / 十字网格波浪激活（Row & Cross Grid Wave）",
+      "asset_id": "Vfx_PG04_GridTileWave",
+      "badge": "已审定 · 基线",
+      "category": "网格关系联动",
+      "size": "十字格阵 0.065s 逐格多米诺波浪",
+      "summary": "对应「激活同行全部友军」或「十字纵横贯通」类网格机制：T 型中枢触发后，翠金方格光柱沿所在整行与整列以 0.065s 错拍逐格向外奔涌，依次弹性激活同行友方建筑并震击同列敌方前哨。",
+      "metrics": [
+        {
+          "k": "格阵扩展",
+          "v": "任意传入 orderedCells[] 即可支持整行、整列、十字或 3×3 九宫格"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 十字波浪",
+          "caption": "PG04 十字方格逐格点亮并联动同行友军/同列敌塔",
+          "anim": "assets/media/pg04_wave_mc.webp",
+          "poster": "assets/posters/pg04_wave_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 全盘格阵",
+          "caption": "PG04 全局方形棋盘十字波浪",
+          "anim": "assets/media/pg04_wave_ov.webp",
+          "poster": "assets/posters/pg04_wave_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG05",
+      "section": "polyomino",
+      "name": "产金 / 产能 3D 浮雕金币喷泉（Gold Coin Resource Fountain）",
+      "asset_id": "Vfx_PG05_GoldCoinFountain",
+      "badge": "已审定 · 基线",
+      "category": "资源与持续状态",
+      "size": "16 枚 3D 倒角浮雕金币 + 金属扫光 + 弹跳物理",
+      "summary": "经济/风车/金矿类多格建筑专属产出反馈！2×2 金库弹性跃动、泛起贴合 2×2 外轮廓的鎏金光浪，同时从 4 处台阶屋顶欢快喷涌出 16 枚带金属高光扫光的 3D 浮雕金币，在空中翻转闪烁并弹性落地。",
+      "metrics": [
+        {
+          "k": "美术材质",
+          "v": "Sculpt Style 0 锻金扫光 + 10 边形倒角浮雕币身，零平面贴片"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 金币翻飞",
+          "caption": "PG05 低角度检视 3D 浮雕金币从 2×2 屋顶喷涌与扫光质感",
+          "anim": "assets/media/pg05_coins_lo.webp",
+          "poster": "assets/posters/pg05_coins_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 2×2 金库产金",
+          "caption": "PG05 实战视角经济建筑产出",
+          "anim": "assets/media/pg05_coins_mc.webp",
+          "poster": "assets/posters/pg05_coins_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG07",
+      "section": "polyomino",
+      "name": "迫击炮高抛多格重火雨（Mortar Siege Barrage）",
+      "asset_id": "Vfx_PG07_MortarBarrage",
+      "badge": "已审定 · 基线",
+      "category": "持续攻击与重火力",
+      "size": "3 发高抛 Mode 8 烈焰彗星 → 错拍轰击 T 型 3 格",
+      "summary": "2×2 重型迫击炮堡垒以 0.14s 节拍高抛齐射 3 发裹挟烈焰彗尾（复用已审定 AC06 Mode 8 火焰）的重炮弹，落点方格提前亮起红色方框锁敌，随即在敌方 T 型要塞 3 处不同占格依次炸开体积爆炎并打出 3 连「白→暖红→白」重击！",
+      "metrics": [
+        {
+          "k": "多格打击感",
+          "v": "高空抛物线火尾 + 方格锁敌框 + 3 连点爆震颤"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 高抛 3 连爆",
+          "caption": "PG07 2×2 迫击炮高抛烈焰炮弹错拍轰击 T 型要塞",
+          "anim": "assets/media/pg07_mortar_mc.webp",
+          "poster": "assets/posters/pg07_mortar_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 跨盘曲射弧线",
+          "caption": "PG07 总览视角检视高抛火弧与落点方框",
+          "anim": "assets/media/pg07_mortar_ov.webp",
+          "poster": "assets/posters/pg07_mortar_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG08",
+      "section": "polyomino",
+      "name": "多格异形自适应冰封 & 护盾（Cell-Aware Freeze & Shield）",
+      "asset_id": "Vfx_PG08_PolyominoAdapt",
+      "badge": "已审定 · 基线",
+      "category": "已有特效多格适配",
+      "size": "1×2 贴合矩形晶盾 + L 型 3 格融合冰川封冻",
+      "summary": "验证已审定特效的多格通用能力：左侧 1×2 友方兵营被严丝合缝的矩形切面光盾（Mode 14）包裹；右侧敌方 L 型 3 格要塞被冰枪命中后，3 格融合成一体化的 L 型厚重冰川冰块（Style 6 + Mode 12 + Mode 13），而内凹的空方格完全保持清爽零误冻！",
+      "metrics": [
+        {
+          "k": "工程接口",
+          "v": "EmitPolyominoFreeze / EmitPolyominoShield 均直接接收 Vector2Int[] 占格数组"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · L 型冰川融冻",
+          "caption": "PG08 低角度特写检视 L 型 3 格严密融合冰封与内凹空格清爽无溢出",
+          "anim": "assets/media/pg08_adapt_lo.webp",
+          "poster": "assets/posters/pg08_adapt_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 1×2 晶盾 + L 型冰封",
+          "caption": "PG08 同屏对比左侧 1×2 贴合护盾与右侧 L 型自适应冰封",
+          "anim": "assets/media/pg08_adapt_mc.webp",
+          "poster": "assets/posters/pg08_adapt_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "BC01",
+      "section": "building",
+      "name": "建筑落盘建造（Building Drop & Craft Plop）",
+      "asset_id": "Vfx_BC01_BuildingPlace",
+      "badge": "已审定 · 基线",
+      "category": "建造与触发",
+      "size": "1.75m 坠落挤压 + 尘环 + 10 木石飞屑",
+      "summary": "新建筑从上方 1.75m 轻快落盘砸入空格，脚底触发厚实挤压回弹（1.36, 0.64, 1.36）+ 真实压凹草坪 + 12 团基座尘云外涌 + 10 块飞溅木块/金星与柔和金光漫射，极具桌面积木落子手感。",
+      "metrics": [
+        {
+          "k": "交互节点",
+          "v": "建造/拖动落盘瞬间，清晰传达「已稳固落位」"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 落盘砸草",
+          "caption": "BC01 低角度检视高塔落盘挤压与尘环飞屑",
+          "anim": "assets/media/bc01_place_lo.webp",
+          "poster": "assets/posters/bc01_place_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 棋格落位",
+          "caption": "BC01 等距实战视角",
+          "anim": "assets/media/bc01_place_mc.webp",
+          "poster": "assets/posters/bc01_place_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "BC02",
+      "section": "building",
+      "name": "相邻关系传导脉冲（Adjacency Buff Transfer）",
+      "asset_id": "Vfx_BC02_AdjacencyBuff",
+      "badge": "已审定 · 基线",
+      "category": "建造与触发",
+      "size": "弧形传导金星脉冲 → 塔顶 3D 雕金 ↑",
+      "summary": "位置关系自走棋最核心的视觉语言！中心工坊弹性触发后，向两侧相邻高塔抛射高弧鎏金星流能量脉冲；邻塔接收瞬间同步弹性轻跃、泛起垂直阳光柔幕，并在塔顶正上方升起一枚 3D 折面鎏金 `↑` 增益箭头！",
+      "metrics": [
+        {
+          "k": "空间可读性",
+          "v": "一眼看懂「谁触发了 → 传给了哪几个相邻建筑 → 获得增益」"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 邻格传能+↑",
+          "caption": "BC02 低角度清晰检视弧线传能与塔顶 3D ↑ 增益箭头",
+          "anim": "assets/media/bc02_adjbuff_lo.webp",
+          "poster": "assets/posters/bc02_adjbuff_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 位置传导",
+          "caption": "BC02 等距实战视角",
+          "anim": "assets/media/bc02_adjbuff_mc.webp",
+          "poster": "assets/posters/bc02_adjbuff_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "BC03",
+      "section": "building",
+      "name": "建筑触发蓄满脉冲（Building Trigger Pop）",
+      "asset_id": "Vfx_BC03_BuildingTrigger",
+      "badge": "已审定 · 基线",
+      "category": "建造与触发",
+      "size": "弹性跃动 + 3D 桂冠升环 + 四芒金星",
+      "summary": "无角色动画对攻中至关重要的「建筑行动播报」：建筑蓄满触发瞬间弹性蓄力轻跃 + 垂直柔金光幕 + 上升雕金桂冠环 + 塔顶绽放 3D 四芒星闪，让玩家在多建筑自动对攻时一眼锁定行动源。",
+      "metrics": [
+        {
+          "k": "视觉节奏",
+          "v": "0.62s 利落不挡视野，高频率触发也不杂乱"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 触发播报",
+          "caption": "BC03 建筑蓄满触发脉冲与弹性跃动",
+          "anim": "assets/media/bc03_trigger_lo.webp",
+          "poster": "assets/posters/bc03_trigger_lo.webp"
+        }
+      ]
+    },
+    {
+      "id": "BC04",
+      "section": "building",
+      "name": "冰霜结晶减速 / 冰冻 · 真实冰川重做 V2（Glacial Ice Freeze V2）",
+      "asset_id": "Vfx_BC04_FrostFreeze_V2",
+      "badge": "R2 重做 · 真实冰川质感",
+      "category": "元素建筑攻击",
+      "size": "3D 冰枪 → 8 块实心冰礁 + 6 面半透冰块 + 冻霜地面",
+      "summary": "针对 R1「不像冰、质感不对」彻底重做：抛弃原 Mode 6 护盾线框玻璃，新建 3 套专属冰川管线——① Style 6（ZWrite On 实心冰川着色器：双深度视差内部裂纹 + 深蓝冰芯→冰青透射→湿润高光）打造 8 块斜切底冰礁与旋转冰枪/碎冰屑；② Mode 12（正背面分离双面折射冰块：背面深海冰蓝阻隔草地透绿，正面厚润冰青与冰霜切棱且清晰透出冰封在内的淡蓝敌塔）；③ Mode 13 贴地有机冻霜龟裂地壳，全程零泥球烟团、零线框网格！",
+      "metrics": [
+        {
+          "k": "着色器升级",
+          "v": "Sculpt Style 6（实心冰礁/冰枪）+ Fx3D Mode 12（双面折射冰块）+ Mode 13（地面冻霜龟裂）"
+        },
+        {
+          "k": "质感对比",
+          "v": "深蓝冰芯 + 斜切棱边冰霜 + 湿润高光 + 冰封塔身内部透视，彻底告别空心玻璃感"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 GIF · 冰川材质检视",
+          "caption": "BC04 R2 近距特写检视实心底冰礁、半透斜切冰块内部透视与碎冰飞溅",
+          "anim": "assets/media/bc04_frost_lo.webp",
+          "poster": "assets/posters/bc04_frost_lo.webp"
+        },
+        {
+          "label": "微距实战 GIF · 冰枪封冻全过程",
+          "caption": "BC04 R2 我方冰塔发射旋转 3D 冰枪 → 命中敌方高塔冰川封冻",
+          "anim": "assets/media/bc04_frost_mc.webp",
+          "poster": "assets/posters/bc04_frost_mc.webp"
+        },
+        {
+          "label": "棋盘总览 GIF · 冷暖对比识别",
+          "caption": "BC04 R2 全局棋盘视角下的冰冻与地面白霜识别度",
+          "anim": "assets/media/bc04_frost_ov.webp",
+          "poster": "assets/posters/bc04_frost_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "BC05",
+      "section": "building",
+      "name": "连锁闪电 3 连跳弹（Chain Lightning 3-Bounce）",
+      "asset_id": "Vfx_BC05_ChainLightning",
+      "badge": "已审定 · 基线",
+      "category": "元素建筑攻击",
+      "size": "3D 十字交叉分叉电弧 + 3 靶错拍跳弹",
+      "summary": "新增 Mode 10 高对比白芯深蓝边电弧着色器（阳光草坪不发白吃色）+ 3D 锯齿随机抖动与分支电弧！我方雷塔触发后瞬间跃击敌方建筑 1 → 跳弹建筑 2 → 跳弹建筑 3，三座建筑错拍打出「白→暖红→白」受击与电火花！",
+      "metrics": [
+        {
+          "k": "着色器管线",
+          "v": "CrucibleAutoChessFx3D Mode 10（16Hz 锯齿抖动 + 侧向分叉电弧）"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 3 连跳弹电弧",
+          "caption": "BC05 3D 分叉闪电连跳 3 座敌方建筑",
+          "anim": "assets/media/bc05_lightning_mc.webp",
+          "poster": "assets/posters/bc05_lightning_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 全盘覆盖",
+          "caption": "BC05 棋盘总览视角",
+          "anim": "assets/media/bc05_lightning_ov.webp",
+          "poster": "assets/posters/bc05_lightning_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "BC06",
+      "section": "building",
+      "name": "持续聚焦魔导光束（Sustained Prism Beam）",
+      "asset_id": "Vfx_BC06_PrismBeam",
+      "badge": "已审定 · 基线",
+      "category": "元素建筑攻击",
+      "size": "0.92s 聚焦激光芯 + 外绕螺旋丝带",
+      "summary": "新增 Mode 11 持续聚焦魔导激光着色器！我方棱镜塔顶亮起耀眼光斑，射出高速流动的炽白紫韵激光芯 + 外层紧绕旋转的能量螺旋丝带，锁定敌方建筑持续 0.92s 连续灼烧，墙面命中点火花四溅并触发 3 段周期性白→暖红受击震颤！",
+      "metrics": [
+        {
+          "k": "适用原型",
+          "v": "棱镜塔 / 阳光聚焦塔 / 持续压制型防御建筑"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 持续激光灼烧",
+          "caption": "BC06 棱镜塔持续聚焦光束与命中点火花",
+          "anim": "assets/media/bc06_beam_mc.webp",
+          "poster": "assets/posters/bc06_beam_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 跨盘射线",
+          "caption": "BC06 棋盘总览视角",
+          "anim": "assets/media/bc06_beam_ov.webp",
+          "poster": "assets/posters/bc06_beam_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "BC07",
+      "section": "building",
+      "name": "6 发箭雨齐射弹幕（6-Shot Volley Salvo）",
+      "asset_id": "Vfx_BC07_VolleyBarrage",
+      "badge": "已审定 · 基线",
+      "category": "元素建筑攻击",
+      "size": "6 枚高抛飞梭 0.055s 错拍齐射 3 敌塔",
+      "summary": "箭塔/蜂巢塔专属密集火力！单次触发连续高抛齐射 6 枚金/翠双色 3D 棱面飞梭，在空中划出优美扇形弹幕弧线并如雨点般噼里啪啦砸向 3 座敌方建筑，引发高频连锁白→暖红→白受击与阵阵烟云！",
+      "metrics": [
+        {
+          "k": "爽感亮点",
+          "v": "0.055s 错拍连发弧线 + 敌阵多点密集受击节奏"
+        }
+      ],
+      "clips": [
+        {
+          "label": "微距 GIF · 6 连齐射雨",
+          "caption": "BC07 箭塔 6 发高抛飞梭齐射 3 座敌方建筑",
+          "anim": "assets/media/bc07_volley_mc.webp",
+          "poster": "assets/posters/bc07_volley_mc.webp"
+        },
+        {
+          "label": "总览 GIF · 弹幕弧线",
+          "caption": "BC07 棋盘总览视角",
+          "anim": "assets/media/bc07_volley_ov.webp",
+          "poster": "assets/posters/bc07_volley_ov.webp"
+        }
+      ]
+    },
+    {
+      "id": "BC08",
+      "section": "building",
+      "name": "建筑坍塌废墟（Building Collapse & Rubble）",
+      "asset_id": "Vfx_BC08_BuildingCollapse",
+      "badge": "已审定 · 基线",
+      "category": "建筑损毁",
+      "size": "剧烈震颤下沉消融 + 24 块石砖木梁 + 16 尘云",
+      "summary": "与玩偶轻噗（AC16）彻底拉开体量！敌方建筑归零瞬间触发致命白→暖红裂击，随即剧烈地震颤并向下塌陷消融进焦坑，同时四面爆飞出 24 块 3D 倒角石砖与木梁废墟（带真实弹地物理）+ 16 团翻滚的厚重瓦砾烟尘！",
+      "metrics": [
+        {
+          "k": "体量区分",
+          "v": "石砖木梁弹跳废墟 + 下沉消融 + 厚重瓦砾烟云，真正建筑毁灭感"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度 GIF · 坍塌飞砖",
+          "caption": "BC08 低角度检视建筑塌陷消融与 24 块石砖木梁弹飞",
+          "anim": "assets/media/bc08_collapse_lo.webp",
+          "poster": "assets/posters/bc08_collapse_lo.webp"
+        },
+        {
+          "label": "微距 GIF · 战局摧毁",
+          "caption": "BC08 实战对攻视角建筑坍塌",
+          "anim": "assets/media/bc08_collapse_mc.webp",
+          "poster": "assets/posters/bc08_collapse_mc.webp"
+        }
+      ]
+    },
     {
       "id": "DM01",
       "section": "dummies",
