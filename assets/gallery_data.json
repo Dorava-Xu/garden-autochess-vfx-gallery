@@ -1,43 +1,43 @@
 {
   "title": "GardenAutoChess · 网格多格建筑 & 自走棋 3D 特效动图库",
-  "subtitle": "立体厚涂体积火（VF01 + 全线升级）· 方形网格多格建筑（PG01–23 + 藤蔓缠绕）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
+  "subtitle": "立体厚涂体积火（VF01 + 全线升级）· 方形网格多格建筑（PG01–31 + 藤蔓缠绕）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
   "stats": {
-    "polyomino_count": 25,
+    "polyomino_count": 33,
     "building_count": 8,
     "dummy_count": 11,
     "vfx_count": 17,
-    "clip_count": 114,
+    "clip_count": 130,
     "fps": 20,
     "resolution": "640×400"
   },
   "highlights": [
     {
-      "id": "PG20",
-      "title": "沉默封锁铁链 · 四形态阶梯贴顶 + 地锚挂锁",
-      "tag": "Batch 5 新增",
-      "anim": "assets/media/pg20_silence_mc.webp",
-      "poster": "assets/posters/pg20_silence_mc.webp"
+      "id": "PG27",
+      "title": "多格建筑闪烁换位 · 零噪点六芒星阵 + 粒子解构重组",
+      "tag": "Batch 6 新增",
+      "anim": "assets/media/pg27_blink_lo.webp",
+      "poster": "assets/posters/pg27_blink_lo.webp"
     },
     {
-      "id": "PG21",
-      "title": "翡翠潮汐巨浪 · 非对称多峰 3D 卷浪 + 贴唇湿沫",
-      "tag": "Batch 5 新增",
-      "anim": "assets/media/pg21_tidal_lo.webp",
-      "poster": "assets/posters/pg21_tidal_lo.webp"
+      "id": "PG28",
+      "title": "狂暴战意攻强战旗 · 实时波动布料 + 交叉战剑斗气",
+      "tag": "Batch 6 新增",
+      "anim": "assets/media/pg28_banner_lo.webp",
+      "poster": "assets/posters/pg28_banner_lo.webp"
     },
     {
-      "id": "PG23",
-      "title": "重力奇点黑洞 · 纯黑视界坍缩 + 蓬松紫烟爆环",
-      "tag": "Batch 5 新增",
-      "anim": "assets/media/pg23_gravity_lo.webp",
-      "poster": "assets/posters/pg23_gravity_lo.webp"
+      "id": "PG29",
+      "title": "天外熔岩陨星坠击 · 手绘水粉炭烟尘浪 + 玄武岩坑",
+      "tag": "Batch 6 新增",
+      "anim": "assets/media/pg29_meteor_lo.webp",
+      "poster": "assets/posters/pg29_meteor_lo.webp"
     },
     {
-      "id": "VF01",
-      "title": "立体厚涂体积火 V5 · 涡旋剔除 + 动态点光",
-      "tag": "立体火基准",
-      "anim": "assets/media/vf01_dusk_glow.webp",
-      "poster": "assets/posters/vf01_dusk_glow.webp"
+      "id": "PG31",
+      "title": "工匠修复重建 · 双色曲面羊角金锤 + 镂空精钢扳手",
+      "tag": "Batch 6 新增",
+      "anim": "assets/media/pg31_repair_lo.webp",
+      "poster": "assets/posters/pg31_repair_lo.webp"
     }
   ],
   "items": [
@@ -74,6 +74,246 @@
           "caption": "VF01 V5 黄昏视角：动态点光源与柔和光学空气光晕",
           "anim": "assets/media/vf01_dusk_glow.webp",
           "poster": "assets/posters/vf01_dusk_glow.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG24",
+      "section": "polyomino",
+      "name": "时间加速 / 发条光环（Chrono Haste Clockwork）",
+      "asset_id": "Vfx_PG24_ChronoHaste",
+      "badge": "已审定 · Batch 6",
+      "category": "增益与辅助",
+      "size": "双层 48° 仰角 10:7 真实齿比反向咬合 3D 黄铜齿轮 + 螺旋青金时间丝带 + 上升加速箭纹",
+      "summary": "时钟塔向友方 2×2 庄园注入加速发条增益：屋顶上方升起两枚按真实齿比（10:7）反向咬合高速旋转的 3D 雕金/碧青黄铜齿轮，双股螺旋时间丝带缠绕向上，伴随不断飞升的加速箭纹与欢快触发弹跳。",
+      "metrics": [
+        {
+          "k": "终审亮点",
+          "v": "10:7 真齿比反向咬合 3D 黄铜齿轮 · 螺旋青金丝带 · 上升加速箭纹"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 咬合发条齿轮",
+          "caption": "PG24 低角度：清晰呈现 48° 仰角咬合双齿轮、螺旋丝带与加速箭纹",
+          "anim": "assets/media/pg24_chrono_lo.webp",
+          "poster": "assets/posters/pg24_chrono_lo.webp"
+        },
+        {
+          "label": "微距实战 · 棋盘加速光环",
+          "caption": "PG24 实战视角：时钟塔施放发条增益与友方 2×2 建筑连续加速触发",
+          "anim": "assets/media/pg24_chrono_mc.webp",
+          "poster": "assets/posters/pg24_chrono_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG25",
+      "section": "polyomino",
+      "name": "鲜血生命汲取链路（Vitality Siphon / Lifesteal Drain）",
+      "asset_id": "Vfx_PG25_VitalitySiphon",
+      "badge": "已审定 · Batch 6",
+      "category": "战斗与回复",
+      "size": "Mode 22.0 三股湿润高光黏稠血瀑 + 沿速度切线拉长 3D 泪滴血花飞溅 + 双端回血喷溅",
+      "summary": "三股粗细动态起伏的 Mode 22.0 湿润高光液态血瀑锁定敌方 L 型要塞，搭配沿速度切线拉长的 3D 泪滴血花模型（Style 9 湿润高光），从敌方屋顶爆溅抽离、沿途拉丝甩落并在友方庄园屋顶炸开回旋血冠融入治疗脉冲。",
+      "metrics": [
+        {
+          "k": "终审亮点",
+          "v": "Mode 22.0 湿润液态血瀑 · 速度切线拉长 3D 血花 · 双端飞溅回血"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 液态血花飞溅",
+          "caption": "PG25 低角度：湿润高光血瀑与头圆尾尖拉长飞溅血滴清晰可见",
+          "anim": "assets/media/pg25_siphon_lo.webp",
+          "poster": "assets/posters/pg25_siphon_lo.webp"
+        },
+        {
+          "label": "微距实战 · 跨场血瀑汲取",
+          "caption": "PG25 实战视角：完整敌方血花爆溅、跨场血瀑拉丝与友堡屋顶血冠回血",
+          "anim": "assets/media/pg25_siphon_mc.webp",
+          "poster": "assets/posters/pg25_siphon_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG26",
+      "section": "polyomino",
+      "name": "圣光天罚 / 耀阳审判光柱（Solar Orbital Smite）",
+      "asset_id": "Vfx_PG26_SolarOrbitalSmite",
+      "badge": "已审定 · Batch 6",
+      "category": "高光大招",
+      "size": "黄金日轮聚光锁阵 → Mode 21.0 通天圣金光柱 + 三层反向旋转 3D 耀阳圣环 + 22 光羽",
+      "summary": "敌方 2×2 堡垒先被黄金日轮外框与细束聚光线锁定蓄力，随后 Mode 21.0 通天圣金审判光柱垂直轰落，三层带菱形日芒尖的 3D 耀阳圣环沿光柱反向旋转，伴随大范围金光冲击波与飘散圣光羽瓣。",
+      "metrics": [
+        {
+          "k": "终审亮点",
+          "v": "聚光预警 → 通天圣金光柱 · 三层反向 3D 耀阳圣环 · 控曝圣金质感"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 天降审判光柱",
+          "caption": "PG26 低角度：日轮聚光 → 圣金光柱轰落与三层旋转 3D 圣环",
+          "anim": "assets/media/pg26_solar_lo.webp",
+          "poster": "assets/posters/pg26_solar_lo.webp"
+        },
+        {
+          "label": "微距实战 · 跨场神圣天罚",
+          "caption": "PG26 实战视角：太阳方尖碑召唤天罚轰击敌方 2×2 堡垒",
+          "anim": "assets/media/pg26_solar_mc.webp",
+          "poster": "assets/posters/pg26_solar_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG27",
+      "section": "polyomino",
+      "name": "多格建筑闪烁换位（Spatial Blink Swap）",
+      "asset_id": "Vfx_PG27_SpatialBlinkSwap",
+      "badge": "已审定 · Batch 6",
+      "category": "阵型与位移",
+      "size": "零噪点纯数学六芒星传送阵 + 3D 雕框环 + 羽化光幕与三道相位扫描环 + 建筑消融散为 54 粒子跨空重组",
+      "summary": "全链路 0 噪点纯数学解析传送视觉：地面展开旋转六芒星同心法阵与 3D 雕框环，丝滑羽化光幕配三道金青相位环扫过源建筑，驱动建筑本体边缘发光消融并散成 54 枚石块与晶粒沿纯净蓝金折跃弧飞抵目标星门，向内聚合重组落盘。",
+      "metrics": [
+        {
+          "k": "终审亮点",
+          "v": "0 噪点纯解析六芒星法阵 · 无纹羽化光幕相位环 · 建筑粒子化跨空重组"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 星门粒子解构重组",
+          "caption": "PG27 低角度：零噪点六芒星传送阵、相位扫描环与建筑粒子化重组",
+          "anim": "assets/media/pg27_blink_lo.webp",
+          "poster": "assets/posters/pg27_blink_lo.webp"
+        },
+        {
+          "label": "微距实战 · 棋盘纯净跨格传送",
+          "caption": "PG27 实战视角：起跳法阵 → 纯净蓝金折跃弧 → 落点粒子聚合重现",
+          "anim": "assets/media/pg27_blink_mc.webp",
+          "poster": "assets/posters/pg27_blink_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG28",
+      "section": "polyomino",
+      "name": "狂暴战意 / 攻强战旗（Berserk War-Banner）",
+      "asset_id": "Vfx_PG28_BerserkWarBanner",
+      "badge": "已审定 · Batch 6",
+      "category": "增益与辅助",
+      "size": "实时多谐波波动 3D 燕尾布料战旗（含金边战纹）+ 交叉 3D 鎏金大剑交击 + Mode 22.5 狂暴斗气焰幕 + 三道战吼波",
+      "summary": "雕金长矛横杆搭载 10×11 细分网格实时顶点物理波动 3D 燕尾旗布（受侧风与插旗惯性真实翻飞起皱、自带织金战纹），重插屋顶后弹出交叉 3D 鎏金大剑交击迸火花，建筑周身燃涌 Mode 22.5 红金狂暴斗气焰幕并震出三道战吼地波。",
+      "metrics": [
+        {
+          "k": "终审亮点",
+          "v": "实时波动 3D 燕尾布料战旗 · 交叉 3D 战剑交击 · 周身红金狂暴斗气壁"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 波动战旗与交叉战剑",
+          "caption": "PG28 低角度：侧风翻飞的实时波动旗布、交叉鎏金大剑与周身狂暴斗气",
+          "anim": "assets/media/pg28_banner_lo.webp",
+          "poster": "assets/posters/pg28_banner_lo.webp"
+        },
+        {
+          "label": "微距实战 · 战意全堡沸腾",
+          "caption": "PG28 实战视角：红金斗气壁、三道战吼波与密集飙升攻强箭头",
+          "anim": "assets/media/pg28_banner_mc.webp",
+          "poster": "assets/posters/pg28_banner_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG29",
+      "section": "polyomino",
+      "name": "天外熔岩陨星坠击（Molten Meteor Cataclysm）",
+      "asset_id": "Vfx_PG29_MoltenMeteor",
+      "badge": "已审定 · Batch 6",
+      "category": "高光大招",
+      "size": "3D 黑曜巨陨石 + Mode 18 立体火彗尾 → 双层放射焦痕陨坑 + 12 块贴地玄武岩 + 不透明手绘 3D 水粉炭烟/尘浪 + 拔地立体火",
+      "summary": "3D 棱角黑曜巨陨石裹挟 Mode 18 立体厚涂火彗尾 65° 砸穿敌方 2×2 堡垒：地表铺开双层放射焦痕与炽热中心余烬，四周拱起 12 块贴地 3D 玄武岩坑环，16 团带火光底反光的深炭水粉雕塑云与 14 团暖土尘浪贴地滚开，拔地立体火冲天而起。",
+      "metrics": [
+        {
+          "k": "终审亮点",
+          "v": "全贴地玄武岩陨坑 · 手绘不透明 3D 水粉炭烟/尘浪 · 拔地 Mode 18 立体火"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 手绘雕塑炭烟陨爆",
+          "caption": "PG29 低角度：自然不透明水粉炭焰烟云、贴地土尘滚浪、玄武岩环与拔地火柱",
+          "anim": "assets/media/pg29_meteor_lo.webp",
+          "poster": "assets/posters/pg29_meteor_lo.webp"
+        },
+        {
+          "label": "微距实战 · 绘本级落地陨星巨爆",
+          "caption": "PG29 实战视角：完整高空陨石俯冲砸地与浑然一体的手绘火烟尘浪质感",
+          "anim": "assets/media/pg29_meteor_mc.webp",
+          "poster": "assets/posters/pg29_meteor_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG30",
+      "section": "polyomino",
+      "name": "花园梦境孢子催眠（Slumber Spore Mist）",
+      "asset_id": "Vfx_PG30_SlumberSpore",
+      "badge": "已审定 · Batch 6",
+      "category": "战斗减益",
+      "size": "Mode 19.0 暮紫薰衣草绒软梦雾 + 4 枚错落漂浮 3D 发光 Z-z-z 字符 + 月瓣荧光",
+      "summary": "花园温室飘出一缕荧光梦境丝带轻拂敌方 L 型要塞，随即涌起如棉花糖般柔滑的暮紫-薰衣草色 Mode 19.0 绒软梦雾，屋顶上方错落摇曳漂浮升起 4 枚立体 3D 发光 Z-z-z 催眠字符与细碎月瓣。",
+      "metrics": [
+        {
+          "k": "终审亮点",
+          "v": "暮紫薰衣草绒软梦雾 · 清晰 3D 漂浮 Z-z-z 字符 · 花园绘本柔控"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 梦雾与 3D Zzz",
+          "caption": "PG30 低角度：绒软薰衣草梦雾轻抱敌堡 + 清晰立体 Z-z-z 飘升",
+          "anim": "assets/media/pg30_slumber_lo.webp",
+          "poster": "assets/posters/pg30_slumber_lo.webp"
+        },
+        {
+          "label": "微距实战 · 催眠控制全貌",
+          "caption": "PG30 实战视角：温室轻放催眠花粉使敌堡沉睡停滞",
+          "anim": "assets/media/pg30_slumber_mc.webp",
+          "poster": "assets/posters/pg30_slumber_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG31",
+      "section": "polyomino",
+      "name": "工匠修复 / 锤敲重建（Artisan Repair & Reconstruction）",
+      "asset_id": "Vfx_PG31_ArtisanRepair",
+      "badge": "已审定 · Batch 6",
+      "category": "经营与经济",
+      "size": "高精双色曲面建模羊角锤（胡桃木车削圆柄 + 八角平击面/弯曲羊角爪）+ 双头精钢扳手（C 形开口 + 镂空梅花口 + 嵌金中脊）",
+      "summary": "高精双色建模工匠羊角锤与双头精钢机械扳手在 2×2 庄园屋脊外圈环绕飞舞：八角金锤头按清脆节拍敲击屋顶迸出暖金火花与升腾翡翠十字，通透镂空双头扳手同步旋拧配合建筑四壁循环上升的翡翠修复光带。",
+      "metrics": [
+        {
+          "k": "终审亮点",
+          "v": "车削木柄/八角羊角金锤 · 精钢 C 口+通透镂空梅花扳手 · 上升翡翠修复带"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 精雕双色锤与扳手",
+          "caption": "PG31 低角度：八角金锤节拍敲击、弯曲羊角爪与通透镂空双头精钢扳手",
+          "anim": "assets/media/pg31_repair_lo.webp",
+          "poster": "assets/posters/pg31_repair_lo.webp"
+        },
+        {
+          "label": "微距实战 · 庄园重建全貌",
+          "caption": "PG31 实战视角：双色精细工匠工具环绕修复与建筑欢快弹跳反馈",
+          "anim": "assets/media/pg31_repair_mc.webp",
+          "poster": "assets/posters/pg31_repair_mc.webp"
         }
       ]
     },
