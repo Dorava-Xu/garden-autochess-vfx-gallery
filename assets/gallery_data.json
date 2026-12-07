@@ -1,46 +1,82 @@
 {
   "title": "GardenAutoChess · 网格多格建筑 & 自走棋 3D 特效动图库",
-  "subtitle": "方形网格多格建筑（PG01–16 + 藤蔓缠绕）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
+  "subtitle": "立体厚涂体积火（VF01 + 全线升级）· 方形网格多格建筑（PG01–16 + 藤蔓缠绕）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
   "stats": {
-    "polyomino_count": 16,
+    "polyomino_count": 17,
     "building_count": 8,
     "dummy_count": 11,
     "vfx_count": 17,
-    "clip_count": 94,
+    "clip_count": 97,
     "fps": 20,
     "resolution": "640×400"
   },
   "highlights": [
     {
-      "id": "PG12",
-      "title": "Cat-5 狂暴风暴银灰飓风 V4",
-      "tag": "Batch 4 精选",
-      "anim": "assets/media/pg12_haste_mc.webp",
-      "poster": "assets/posters/pg12_haste_mc.webp"
-    },
-    {
-      "id": "PG13",
-      "title": "锻钢盾刺反甲 · 格挡直线弹反",
-      "tag": "Batch 4 精选",
-      "anim": "assets/media/pg13_thorns_mc.webp",
-      "poster": "assets/posters/pg13_thorns_mc.webp"
+      "id": "VF01",
+      "title": "立体厚涂体积火 V5 · 涡旋剔除 + 动态点光",
+      "tag": "立体火升级",
+      "anim": "assets/media/vf01_dusk_glow.webp",
+      "poster": "assets/posters/vf01_dusk_glow.webp"
     },
     {
       "id": "PG16",
-      "title": "过载自爆 · 16 舌不规则狂暴爆炎",
-      "tag": "Batch 4 精选",
-      "anim": "assets/media/pg16_blast_lo.webp",
-      "poster": "assets/posters/pg16_blast_lo.webp"
+      "title": "过载自爆 V4 · 翻涌厚涂火云 3×3 巨爆",
+      "tag": "立体火升级",
+      "anim": "assets/media/pg16_v3_lo.webp",
+      "poster": "assets/posters/pg16_v3_lo.webp"
     },
     {
       "id": "PG15",
-      "title": "龙窑纵贯烈焰喷射走廊",
-      "tag": "Batch 4 精选",
-      "anim": "assets/media/pg15_flame_mc.webp",
-      "poster": "assets/posters/pg15_flame_mc.webp"
+      "title": "龙窑走廊 V3 · 连续翻涌厚涂龙息火云流",
+      "tag": "立体火升级",
+      "anim": "assets/media/pg15_v2_lo.webp",
+      "poster": "assets/posters/pg15_v2_lo.webp"
+    },
+    {
+      "id": "AC06",
+      "title": "烈焰法球 V3 · 圆润火球 + 顺切线拖尾群炸",
+      "tag": "立体火升级",
+      "anim": "assets/media/ac06_v2_lo.webp",
+      "poster": "assets/posters/ac06_v2_lo.webp"
     }
   ],
   "items": [
+    {
+      "id": "VF01",
+      "section": "polyomino",
+      "name": "立体厚涂体积火原型 V5（柔锋笔尖 + 全周涡旋不规则剔除）",
+      "asset_id": "Vfx_VF01_VolumetricImpastoFire",
+      "badge": "已审定 · 立体厚涂火",
+      "category": "体积火焰基准",
+      "size": "沸腾云团底座 + 柔锋主副火舌 + 360° Voronoi 边缘凹口与上升破洞火滴",
+      "summary": "保留立式火苗的经典辨识度，柔化生硬针尖改为圆润手绘笔锋，叠加沸腾火云底座与整圈 360° Voronoi 不规则凹口剔除，跃起的离体火滴通过内部涡旋破洞自然消散。",
+      "metrics": [
+        {
+          "k": "新增实时滑条",
+          "v": "右侧材质面板新增：整圈边缘剔除深度 / 涡旋缺口与内部破洞 / 剔除切边锐度"
+        }
+      ],
+      "clips": [
+        {
+          "label": "日间正面 · 不规则厚涂火",
+          "caption": "VF01 V5 日间正面：柔锋火尖 + 两侧不规则涡旋凹口",
+          "anim": "assets/media/vf01_day_front.webp",
+          "poster": "assets/posters/vf01_day_front.webp"
+        },
+        {
+          "label": "侧面 90° · 真立体轮廓",
+          "caption": "VF01 V5 侧面视角：360° 不规则雕塑火体量",
+          "anim": "assets/media/vf01_day_side.webp",
+          "poster": "assets/posters/vf01_day_side.webp"
+        },
+        {
+          "label": "黄昏逆光 · 暖橙点光",
+          "caption": "VF01 V5 黄昏视角：动态点光源与柔和光学空气光晕",
+          "anim": "assets/media/vf01_dusk_glow.webp",
+          "poster": "assets/posters/vf01_dusk_glow.webp"
+        }
+      ]
+    },
     {
       "id": "PG09",
       "section": "polyomino",
@@ -232,60 +268,60 @@
     {
       "id": "PG15",
       "section": "polyomino",
-      "name": "龙窑纵贯烈焰喷射走廊（Dragon-Kiln Flame Jet）",
-      "asset_id": "Vfx_PG15_FlameCorridor",
-      "badge": "已审定 · 基线",
-      "category": "重型元素与机关",
-      "size": "1.08s 水平喷射 Mode 8 龙息火锥 + 敌堡燃焰",
-      "summary": "复用已审定 AC06 Mode 8 体积火焰，重构成水平纵贯 3 格的龙息喷火器！1×2 龙窑炮口持续喷射 1.08s 汹涌翻滚的红橙金芯火焰喷流，沿路烤焦 3 格草坪并在敌方 L 型要塞表面卷起舔舐火舌与 3 连灼烧红闪！",
+      "name": "龙窑纵贯烈焰走廊 V3（连续翻涌厚涂龙息火云流）",
+      "asset_id": "Vfx_PG15_FlameCorridor_V3",
+      "badge": "已审定 · 立体厚涂火",
+      "category": "多格建筑火焰",
+      "size": "10 团高速向前翻滚扩张厚涂火云流 + 敌堡翻涌火浪 + 双动态点光",
+      "summary": "告别僵硬的喷射管束：10 团高速循环向前翻滚扩张的 3D 厚涂火云从龙窑熔金炮口持续涌出，沿 3 格走廊翻腾变宽并撞上敌方 L 型要塞炸开不规则火浪！",
       "metrics": [
         {
-          "k": "视觉张力",
-          "v": "水平火锥喷流 + 火星激射 + 目标舔舐火舌三层体积叠加"
+          "k": "核心改进",
+          "v": "连续翻滚扩张火云流 · 全周不规则涡旋轮廓 · 双 URP 暖橙点光"
         }
       ],
       "clips": [
         {
-          "label": "微距 GIF · 龙息水平喷火",
-          "caption": "PG15 1×2 龙窑喷出 3 格水平龙息火焰持续灼烧 L 型要塞",
-          "anim": "assets/media/pg15_flame_mc.webp",
-          "poster": "assets/posters/pg15_flame_mc.webp"
+          "label": "低角度 · 翻涌龙息流",
+          "caption": "PG15 V3 低角度：滚滚翻涌的 3D 厚涂龙息火云流",
+          "anim": "assets/media/pg15_v2_lo.webp",
+          "poster": "assets/posters/pg15_v2_lo.webp"
         },
         {
-          "label": "总览 GIF · 纵贯火道覆盖",
-          "caption": "PG15 棋盘总览视角火焰走廊",
-          "anim": "assets/media/pg15_flame_ov.webp",
-          "poster": "assets/posters/pg15_flame_ov.webp"
+          "label": "实战微距 · 纵贯燃堡",
+          "caption": "PG15 V3 实战视角：3 格翻涌龙息与敌堡着火暖光",
+          "anim": "assets/media/pg15_v2_mc.webp",
+          "poster": "assets/posters/pg15_v2_mc.webp"
         }
       ]
     },
     {
       "id": "PG16",
       "section": "polyomino",
-      "name": "能量过载自爆 · 不规则狂暴爆炎 V2（Irregular Meltdown Blast V2）",
-      "asset_id": "Vfx_PG16_OverchargeBlast_V2",
-      "badge": "已审定 · 基线",
-      "category": "重型元素与机关",
-      "size": "16 舌非对称狂暴火舌 + 18 团翻涌炽底烟云 + 28 飞石",
-      "summary": "彻底移除 R1 的规则半圆火罩与圆形气环：改为 4 处偏心错落小火芯 + 16 条高低长短剧烈随机的 3D 弯曲火舌向四面狂暴喷射，叠加 18 团大小不一的奶油烟云与炽红底照焦烟（Style 5）不规则外涌，配合 28 块飞石横扫 3×3 敌阵，爆炸轮廓极其狂野有机！",
+      "name": "过载自爆 3×3 巨爆 V4（翻涌厚涂火云 + 涡旋破洞）",
+      "asset_id": "Vfx_PG16_OverchargeBlast_V4",
+      "badge": "已审定 · 立体厚涂火",
+      "category": "多格建筑火焰",
+      "size": "14 团不规则 3D 翻涌火云团 + 5 缕柔和外舔 + 360° 涡旋剔除 + 点光",
+      "summary": "彻底替换原有 16 根海胆状尖锥：改为 80% 非对称向外剧烈翻涌膨胀的 3D 雕塑火云团 + 20% 外缘短小柔尖卷舔，消散后半程通过 Voronoi 涡旋破洞自然撕裂成深绯残火碎片！",
       "metrics": [
         {
-          "k": "轮廓打破",
-          "v": "零几何半球/圆环，全非对称多瓣火舌 + 焦烟喷涌"
+          "k": "核心改进",
+          "v": "告别海胆尖刺束 · 全周不规则涡旋凹口 · 中后段内部破洞撕裂消散"
         }
       ],
       "clips": [
         {
-          "label": "低角度 GIF · 预警到巨爆",
-          "caption": "PG16 近距检视 0.44s 过载预警收缩与震撼气浪大爆破",
-          "anim": "assets/media/pg16_blast_lo.webp",
-          "poster": "assets/posters/pg16_blast_lo.webp"
+          "label": "低角度 · 翻涌火云巨爆",
+          "caption": "PG16 V4 低角度：饱满非对称厚涂火云爆炸与四周建筑暖光",
+          "anim": "assets/media/pg16_v3_lo.webp",
+          "poster": "assets/posters/pg16_v3_lo.webp"
         },
         {
-          "label": "总览 GIF · 3×3 范围掀翻",
-          "caption": "PG16 总览视角波及 3 座敌方多格建筑",
-          "anim": "assets/media/pg16_blast_ov.webp",
-          "poster": "assets/posters/pg16_blast_ov.webp"
+          "label": "棋盘总览 · 3×3 爆破",
+          "caption": "PG16 V4 总览视角：预警收缩 → 不规则火云大爆破",
+          "anim": "assets/media/pg16_v3_ov.webp",
+          "poster": "assets/posters/pg16_v3_ov.webp"
         }
       ]
     },
@@ -472,30 +508,30 @@
     {
       "id": "PG07",
       "section": "polyomino",
-      "name": "迫击炮高抛多格重火雨（Mortar Siege Barrage）",
-      "asset_id": "Vfx_PG07_MortarBarrage",
-      "badge": "已审定 · 基线",
-      "category": "持续攻击与重火力",
-      "size": "3 发高抛 Mode 8 烈焰彗星 → 错拍轰击 T 型 3 格",
-      "summary": "2×2 重型迫击炮堡垒以 0.14s 节拍高抛齐射 3 发裹挟烈焰彗尾（复用已审定 AC06 Mode 8 火焰）的重炮弹，落点方格提前亮起红色方框锁敌，随即在敌方 T 型要塞 3 处不同占格依次炸开体积爆炎并打出 3 连「白→暖红→白」重击！",
+      "name": "迫击炮多格重火雨 V3（顺切线重火球 + 翻涌火云爆破）",
+      "asset_id": "Vfx_PG07_MortarBarrage_V3",
+      "badge": "已审定 · 立体厚涂火",
+      "category": "多格建筑火焰",
+      "size": "3 发圆润重火球 + 顺抛物线切线渐小尾团与火星 + 屋顶翻涌破洞火云",
+      "summary": "3 发重炮弹全面升级为饱满厚涂火球 + 顺真实抛物线切线向后甩出的渐小火团与下坠火星，错拍砸落敌方 T 型要塞炸开饱满火云团并经 Voronoi 破洞撕碎消散！",
       "metrics": [
         {
-          "k": "多格打击感",
-          "v": "高空抛物线火尾 + 方格锁敌框 + 3 连点爆震颤"
+          "k": "核心改进",
+          "v": "顺抛物线切线拖尾/火星 · 屋顶饱满爆炎与清晰的涡旋破洞撕裂消散"
         }
       ],
       "clips": [
         {
-          "label": "微距 GIF · 高抛 3 连爆",
-          "caption": "PG07 2×2 迫击炮高抛烈焰炮弹错拍轰击 T 型要塞",
-          "anim": "assets/media/pg07_mortar_mc.webp",
-          "poster": "assets/posters/pg07_mortar_mc.webp"
+          "label": "低角度 · 切线火雨轰堡",
+          "caption": "PG07 V3 低角度：抛物线顺切线拖尾与屋顶涡旋破洞消散",
+          "anim": "assets/media/pg07_v2_lo.webp",
+          "poster": "assets/posters/pg07_v2_lo.webp"
         },
         {
-          "label": "总览 GIF · 跨盘曲射弧线",
-          "caption": "PG07 总览视角检视高抛火弧与落点方框",
-          "anim": "assets/media/pg07_mortar_ov.webp",
-          "poster": "assets/posters/pg07_mortar_ov.webp"
+          "label": "实战微距 · 三连爆炎",
+          "caption": "PG07 V3 实战视角：2×2 炮台跨场齐射与屋顶连环火云",
+          "anim": "assets/media/pg07_v2_mc.webp",
+          "poster": "assets/posters/pg07_v2_mc.webp"
         }
       ]
     },
@@ -1220,30 +1256,30 @@
     {
       "id": "AC06",
       "section": "vfx",
-      "name": "烈焰炎阳法球 · 3D 体积火舌爆炎（Blazing Fireball V4）",
-      "asset_id": "Vfx_AC06_ExplodingOrb_V4",
-      "badge": "已通过 · 冻结原样",
-      "category": "弹道与投射",
-      "size": "3D 烈焰水滴壳 + 8 舌爆炎 + 暖烟火星",
-      "summary": "彻底重做为真正的绘本风 3D 体积烈焰！新增 Mode 8 猩红→亮橙→紧致金芯黑体火焰着色器；飞行期包裹双层 3D 跃动火焰水滴壳 + 烈焰丝带 + 沿途不断脱落跃动小火苗与红金火星；落地爆发 3D 翻涌火球核心 + 8 道向四周卷曲升腾的 3D 火焰舌 + 暖灰燃烟与 26 枚弹跳火星（零圆圈、零塑料光球）。",
+      "name": "烈焰法球群炸 V3（圆润火球 + 顺切线拖尾/火星 + 翻涌群爆）",
+      "asset_id": "Vfx_AC06_FireballCluster_V3",
+      "badge": "已审定 · 立体厚涂火",
+      "category": "基础战斗火焰",
+      "size": "饱满厚涂火球头 + 顺切线渐小火团尾迹 + 向后甩出火星 + 翻涌火云群炸",
+      "summary": "彻底解决原版三叉胡萝卜球头与拖尾朝天立蜡烛/朝上火星：球头改为圆润沸腾的厚涂火球，拖尾火团与火星严格沿实时飞行反切线 `-velDir` 向后渐小甩出并微坠，落点爆开饱满翻涌火云团！",
       "metrics": [
         {
-          "k": "评审结论",
-          "v": "Round 4 已通过（冻结未改动）"
+          "k": "核心改进",
+          "v": "球头零尖刺 · 拖尾火团/火星 100% 顺切线向后微坠 · 落点翻涌火云"
         }
       ],
       "clips": [
         {
-          "label": "R4 微距 GIF · 烈焰法球爆炎",
-          "caption": "AC06 V4 烈焰飞驰→8 舌 3D 体积火球爆发完整动图",
-          "anim": "assets/media/ac06_r2_mc.webp",
-          "poster": "assets/posters/ac06_r2_mc.webp"
+          "label": "低角度 · 飞球拖尾与群爆",
+          "caption": "AC06 V3 低角度：饱满火球头、顺切线渐小尾焰与落点翻涌火云",
+          "anim": "assets/media/ac06_v2_lo.webp",
+          "poster": "assets/posters/ac06_v2_lo.webp"
         },
         {
-          "label": "R4 总览 GIF · 棋盘火球炸场",
-          "caption": "AC06 V4 棋盘俯视烈焰爆破动图",
-          "anim": "assets/media/ac06_r2_ov.webp",
-          "poster": "assets/posters/ac06_r2_ov.webp"
+          "label": "实战微距 · 抛射全景",
+          "caption": "AC06 V3 实战视角：完整抛物线拖尾与暖橙点光照明",
+          "anim": "assets/media/ac06_v2_mc.webp",
+          "poster": "assets/posters/ac06_v2_mc.webp"
         }
       ]
     },
