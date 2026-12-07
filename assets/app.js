@@ -12,7 +12,7 @@
   };
 
   async function init() {
-    const res = await fetch("assets/gallery_data.json");
+    const res = await fetch("assets/gallery_data.json?v=batch5");
     state.data = await res.json();
     $("#pageTitle").textContent = state.data.title;
     $("#pageSubtitle").textContent = state.data.subtitle;

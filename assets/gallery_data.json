@@ -1,43 +1,43 @@
 {
   "title": "GardenAutoChess · 网格多格建筑 & 自走棋 3D 特效动图库",
-  "subtitle": "立体厚涂体积火（VF01 + 全线升级）· 方形网格多格建筑（PG01–16 + 藤蔓缠绕）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
+  "subtitle": "立体厚涂体积火（VF01 + 全线升级）· 方形网格多格建筑（PG01–23 + 藤蔓缠绕）· 双边建筑关系对攻（BC01–08）· 白模打击感（DM01–11）· 基础特效库（AC01–17）",
   "stats": {
-    "polyomino_count": 17,
+    "polyomino_count": 25,
     "building_count": 8,
     "dummy_count": 11,
     "vfx_count": 17,
-    "clip_count": 97,
+    "clip_count": 114,
     "fps": 20,
     "resolution": "640×400"
   },
   "highlights": [
     {
+      "id": "PG20",
+      "title": "沉默封锁铁链 · 四形态阶梯贴顶 + 地锚挂锁",
+      "tag": "Batch 5 新增",
+      "anim": "assets/media/pg20_silence_mc.webp",
+      "poster": "assets/posters/pg20_silence_mc.webp"
+    },
+    {
+      "id": "PG21",
+      "title": "翡翠潮汐巨浪 · 非对称多峰 3D 卷浪 + 贴唇湿沫",
+      "tag": "Batch 5 新增",
+      "anim": "assets/media/pg21_tidal_lo.webp",
+      "poster": "assets/posters/pg21_tidal_lo.webp"
+    },
+    {
+      "id": "PG23",
+      "title": "重力奇点黑洞 · 纯黑视界坍缩 + 蓬松紫烟爆环",
+      "tag": "Batch 5 新增",
+      "anim": "assets/media/pg23_gravity_lo.webp",
+      "poster": "assets/posters/pg23_gravity_lo.webp"
+    },
+    {
       "id": "VF01",
       "title": "立体厚涂体积火 V5 · 涡旋剔除 + 动态点光",
-      "tag": "立体火升级",
+      "tag": "立体火基准",
       "anim": "assets/media/vf01_dusk_glow.webp",
       "poster": "assets/posters/vf01_dusk_glow.webp"
-    },
-    {
-      "id": "PG16",
-      "title": "过载自爆 V4 · 翻涌厚涂火云 3×3 巨爆",
-      "tag": "立体火升级",
-      "anim": "assets/media/pg16_v3_lo.webp",
-      "poster": "assets/posters/pg16_v3_lo.webp"
-    },
-    {
-      "id": "PG15",
-      "title": "龙窑走廊 V3 · 连续翻涌厚涂龙息火云流",
-      "tag": "立体火升级",
-      "anim": "assets/media/pg15_v2_lo.webp",
-      "poster": "assets/posters/pg15_v2_lo.webp"
-    },
-    {
-      "id": "AC06",
-      "title": "烈焰法球 V3 · 圆润火球 + 顺切线拖尾群炸",
-      "tag": "立体火升级",
-      "anim": "assets/media/ac06_v2_lo.webp",
-      "poster": "assets/posters/ac06_v2_lo.webp"
     }
   ],
   "items": [
@@ -74,6 +74,252 @@
           "caption": "VF01 V5 黄昏视角：动态点光源与柔和光学空气光晕",
           "anim": "assets/media/vf01_dusk_glow.webp",
           "poster": "assets/posters/vf01_dusk_glow.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG17",
+      "section": "polyomino",
+      "name": "建筑拆解售卖 + 3D 金币中心扩散归库（Demolish Refund）",
+      "asset_id": "Vfx_PG17_DemolishRefund",
+      "badge": "已审定 · Batch 5",
+      "category": "经营与经济",
+      "size": "金边 3D 溶解 + 中心核心爆闪 + 12 枚 3D 浮雕旋币 360° 扩散环 → 回吸金库",
+      "summary": "2×2 建筑售卖拆解时触发金边 3D 溶解与建筑几何正中心爆闪，12 枚浮雕 3D 金币全部由中心核心点喷涌诞生、呈 360° 抛物线大幅扩散成环并短暂停顿，随后沿金丝尾迹齐刷刷飞回金库并触发收币弹跳。",
+      "metrics": [
+        {
+          "k": "核心特性",
+          "v": "中心起爆 360° 散币环 · 浮雕 3D 旋币归库 · 暖金 URP 动态点光"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 中心爆发扩散回币",
+          "caption": "PG17 低角度：建筑几何中心金爆 → 360° 宽幅散币环 → 弧线飞入左侧金库",
+          "anim": "assets/media/pg17_demolish_lo.webp",
+          "poster": "assets/posters/pg17_demolish_lo.webp"
+        },
+        {
+          "label": "微距实战 · 棋盘全局归库",
+          "caption": "PG17 实战视角：完整三段式中心扩散喷泉与金库受币弹跳反馈",
+          "anim": "assets/media/pg17_demolish_mc.webp",
+          "poster": "assets/posters/pg17_demolish_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG18",
+      "section": "polyomino",
+      "name": "多建筑阵型羁绊激活 + 3D 皇家冠冕（Formation Synergy）",
+      "asset_id": "Vfx_PG18_FormationSynergy",
+      "badge": "已审定 · Batch 5",
+      "category": "阵型与羁绊",
+      "size": "3 建筑统一黄金外轮廓 + 共享边焊缝 + 3 股金丝带 + 专属 3D 五尖镶宝皇冠",
+      "summary": "3 座咬合的多格建筑点亮统一帝王金外轮廓与共享边焊缝，3 股旋转金丝带从屋脊汇入顶部升起的专属 3D 雕刻五尖镶宝皇冠与悬浮金钻，伴随地面同心圆日轮光波与全阵欢呼弹跳。",
+      "metrics": [
+        {
+          "k": "核心特性",
+          "v": "专属 3D 五尖镶宝皇冠 + 悬浮金钻 · 3 建筑连体金框 · 同心日轮波"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 皇冠羁绊激活",
+          "caption": "PG18 低角度：3 建筑连体黄金外框与专属旋转 3D 五尖皇冠",
+          "anim": "assets/media/pg18_synergy_lo.webp",
+          "poster": "assets/posters/pg18_synergy_lo.webp"
+        },
+        {
+          "label": "微距实战 · 羁绊全阵欢呼",
+          "caption": "PG18 实战视角：3 建筑同步欢呼弹跳与棋盘日轮扩散",
+          "anim": "assets/media/pg18_synergy_mc.webp",
+          "poster": "assets/posters/pg18_synergy_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG19",
+      "section": "polyomino",
+      "name": "碎甲破防 + 3D 金属鸢盾裂开（Armor Shatter）",
+      "asset_id": "Vfx_PG19_ArmorShatter",
+      "badge": "已审定 · Batch 5",
+      "category": "战斗减益",
+      "size": "破甲紫流弹 + 高悬 3D 锯齿裂开金属盾 + 裂口金光斩 + 18 枚钢紫碎片 + 易伤紫框",
+      "summary": "破甲塔射出紫金流光命中敌方 2×2 堡垒，屋顶上方高悬的 3D 银钢金属鸢盾沿锯齿裂纹炸裂分开，裂口闪现垂直金光斩并四溅 18 枚钢紫碎甲片，双半盾旋转滞留标记易伤状态。",
+      "metrics": [
+        {
+          "k": "核心特性",
+          "v": "高悬全视野银钢裂盾 · 裂口金光斩 · 18 枚碎甲飞片 · 易伤紫框"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 碎盾裂开",
+          "caption": "PG19 低角度：屋顶上方 3D 金属鸢盾沿锯齿裂纹崩裂旋转",
+          "anim": "assets/media/pg19_shatter_lo.webp",
+          "poster": "assets/posters/pg19_shatter_lo.webp"
+        },
+        {
+          "label": "微距实战 · 跨场破防",
+          "caption": "PG19 实战视角：破甲弹发射 → 敌堡顿帧震颤 → 持续碎盾易伤标记",
+          "anim": "assets/media/pg19_shatter_mc.webp",
+          "poster": "assets/posters/pg19_shatter_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG20",
+      "section": "polyomino",
+      "name": "沉默封锁铁链 + 3D 禁咒光环（Silence Chains · 全形态自适应）",
+      "asset_id": "Vfx_PG20_SilenceChains",
+      "badge": "已审定 · Batch 5",
+      "category": "战斗减益",
+      "size": "棱角锻铁横档锚链 + 全形态阶梯贴顶（L/T/2×2/Z）+ 4 地锚铁桩 + 装甲挂锁 + ⊘ 禁咒环",
+      "summary": "采用全多联骨牌拓扑自适应阶梯布链算法：自动识别 L 型、T 型、2×2 正中十字与 Z 型双翼补锁，精准贴合每格高低屋顶垂直爬阶落壁并斜插 3D 锻铁地锚桩，屋脊交汇处加装重型十字铁箍挂锁、发光紫晶锁孔与旋转 3D ⊘ 禁咒环。",
+      "metrics": [
+        {
+          "k": "核心特性",
+          "v": "全多联骨牌阶梯自适应零悬空 · 锻铁横档锚链 · 地锚铁桩 + 装甲挂锁"
+        }
+      ],
+      "clips": [
+        {
+          "label": "近景特写 A · L 型与 T 型阶梯贴顶",
+          "caption": "PG20 近景 A：L 型拐角与 T 型交汇顶阶梯贴链、挂锁与斜插地锚桩",
+          "anim": "assets/media/pg20_silence_lo.webp",
+          "poster": "assets/posters/pg20_silence_lo.webp"
+        },
+        {
+          "label": "近景特写 B · 2×2 方堡与 Z 型曲楼",
+          "caption": "PG20 近景 B：2×2 居中十字锁链 + Z 型自动补第三道压翼铁链",
+          "anim": "assets/media/pg20_silence_lo2.webp",
+          "poster": "assets/posters/pg20_silence_lo2.webp"
+        },
+        {
+          "label": "棋盘全景 · 四形态同步封锁",
+          "caption": "PG20 全景：7×5 演武场齐射四道紫光同步锁死 L / T / 2×2 / Z 四种形状",
+          "anim": "assets/media/pg20_silence_mc.webp",
+          "poster": "assets/posters/pg20_silence_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG21",
+      "section": "polyomino",
+      "name": "翡翠花园潮汐巨浪 3D 横扫（Tidal Wave Sweep）",
+      "asset_id": "Vfx_PG21_TidalWaveSweep",
+      "badge": "已审定 · Batch 5",
+      "category": "多格元素技能",
+      "size": "Mode 19.5 非对称多峰 3D 封闭厚卷浪 + 共享浪尖贴唇湿沫链 + Filmic 控曝",
+      "summary": "水密封闭 3D 非对称多峰卷筒水墙（深海墨蓝凹腹阴影 → 翡翠日光焦散浪背 → 碎浪舌浪唇，严格 Filmic 控曝零泛白）；共享数学函数 EvalTidalCrestLip 将湿润海沫滚团与衍生碎沫珠 0mm 锁死附着在真实主副浪尖，所有水滴直接从浪尖喷溅。",
+      "metrics": [
+        {
+          "k": "核心特性",
+          "v": "非对称多峰 3D 封闭厚浪 · 0mm 浪峰锁死湿沫链 · Filmic 严格控曝"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 不规则卷浪与贴唇海沫",
+          "caption": "PG21 低角度：非对称多峰翡翠 3D 卷浪与紧咬浪尖翻卷的湿润海沫链",
+          "anim": "assets/media/pg21_tidal_lo.webp",
+          "poster": "assets/posters/pg21_tidal_lo.webp"
+        },
+        {
+          "label": "微距实战 · 狂浪贯通横扫",
+          "caption": "PG21 实战视角：4.4m 纵深横扫敌方 L 堡与 1×2 塔连环拍击",
+          "anim": "assets/media/pg21_tidal_mc.webp",
+          "poster": "assets/posters/pg21_tidal_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG22",
+      "section": "polyomino",
+      "name": "兵营石金传送门 + 单位召唤出兵（Portal Spawn）",
+      "asset_id": "Vfx_PG22_PortalSpawn",
+      "badge": "已审定 · Batch 5",
+      "category": "阵型与召唤",
+      "size": "雕刻柱墩楔石金拱门 + Mode 20.5 蓝金漩涡门膜 + 两波跃出小兵 + 地面符阵",
+      "summary": "2×2 兵营门前拔地升起由阶梯石墩、切面楔石块与拱心石构成的 3D 石金传送拱门，门内高速旋转 Mode 20.5 深蓝-碧青-金白漩涡门膜，随后两波友方白模单位伴随金青火花与地面符阵从中跃出冲锋。",
+      "metrics": [
+        {
+          "k": "核心特性",
+          "v": "切面石金楔石拱门 · Mode 20.5 漩涡门膜 · 两波冲锋出兵编排"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 雕刻拱门出兵",
+          "caption": "PG22 低角度：雕刻石金楔石拱门、蓝金漩涡与两波友军跃出",
+          "anim": "assets/media/pg22_portal_lo.webp",
+          "poster": "assets/posters/pg22_portal_lo.webp"
+        },
+        {
+          "label": "微距实战 · 战场前线对峙",
+          "caption": "PG22 实战视角：兵营出兵对峙敌方塔楼的完整空间站位",
+          "anim": "assets/media/pg22_portal_mc.webp",
+          "poster": "assets/posters/pg22_portal_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG23",
+      "section": "polyomino",
+      "name": "重力奇点黑洞坍缩 + 虚空爆破（Gravity Singularity）",
+      "asset_id": "Vfx_PG23_GravitySingularity",
+      "badge": "已审定 · Batch 5",
+      "category": "高光大招",
+      "size": "Mode 20.0 纯黑事件视界 + Mode 20.5 倾斜吸积盘 + 28 旋吸碎屑 → 360° 蓬松紫烟爆破环",
+      "summary": "敌方 3 座建筑群正上方高悬光滑纯黑 Mode 20.0 事件视界与炽白-电紫引力透镜环，倾斜旋转的 Mode 20.5 吸积盘狂卷 28 枚碎石星屑向心坍缩；随后急剧缩核并炸开 360° 太阳光塑形的绒软暗灰紫爆破烟环与内部电紫余烬。",
+      "metrics": [
+        {
+          "k": "核心特性",
+          "v": "光滑黑洞视界 + 倾斜吸积盘 · 360° 真实光照蓬松爆破烟环"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 黑洞坍缩与爆烟",
+          "caption": "PG23 低角度：纯黑视界 + 电紫吸积盘旋吸 → 360° 绒软暗紫爆破烟环",
+          "anim": "assets/media/pg23_gravity_lo.webp",
+          "poster": "assets/posters/pg23_gravity_lo.webp"
+        },
+        {
+          "label": "微距实战 · 3 建筑群控巨爆",
+          "caption": "PG23 实战视角：3 座敌堡震颤吸扯 → 全员同步重击爆散",
+          "anim": "assets/media/pg23_gravity_mc.webp",
+          "poster": "assets/posters/pg23_gravity_mc.webp"
+        }
+      ]
+    },
+    {
+      "id": "PG06",
+      "section": "polyomino",
+      "name": "腐蚀毒沼 V2（绒软太阳光蓬松毒雾 + 毒球重制）",
+      "asset_id": "Vfx_PG06_ToxicAcidMire_V2",
+      "badge": "已审定 · Batch 5 重制",
+      "category": "多格元素技能",
+      "size": "Mode 19.0 绒软 FBM 太阳光蓬松毒球与毒雾（绿紫自然融合）+ 虹彩毒泡 + 冒泡酸池",
+      "summary": "全面升级的 V2 腐蚀毒沼：饱满蓬松的 Mode 19.0 毒球拖曳顺切线毒雾飞砸敌方 L 型要塞，命中后从冒泡酸池与屋顶持续涌出真实太阳光塑形的绒软蓬松毒雾（每朵毒云底部暗沼紫影自然过渡至向阳酸翠顶面），辅以虹彩半透毒泡与克制毒玉微光。",
+      "metrics": [
+        {
+          "k": "核心特性",
+          "v": "Mode 19.0 绒软太阳光蓬松毒雾 · 单团绿紫自然融合 · 虹彩毒泡酸池"
+        }
+      ],
+      "clips": [
+        {
+          "label": "低角度特写 · 毒球与蓬松毒雾",
+          "caption": "PG06 V2 低角度：饱满蓬松毒球抛射 + 绒软绿紫融合毒雾与虹彩毒泡",
+          "anim": "assets/media/pg06_toxic_v2_lo.webp",
+          "poster": "assets/posters/pg06_toxic_v2_lo.webp"
+        },
+        {
+          "label": "微距实战 · 全堡毒沼腐蚀",
+          "caption": "PG06 V2 实战视角：清晰白模敌堡被蓬松翻涌毒瘴与冒泡酸池包裹",
+          "anim": "assets/media/pg06_toxic_v2_mc.webp",
+          "poster": "assets/posters/pg06_toxic_v2_mc.webp"
         }
       ]
     },
